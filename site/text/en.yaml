@@ -1,0 +1,36 @@
+lang_name: English
+tagline: Government holidays for every Indian state, each with its order.
+choose: Choose your state
+next: Next holiday
+today: Today
+missing_title: States still missing
+missing: These lists are not here yet. Anyone can add one, no coding needed.
+add_state: How to add a state
+holidays_title: "{state} government holidays {year}"
+page_desc: "{state} government holiday list {year} with dates, weekdays and the government order. Free, no ads."
+count: "{n} days"
+to_calendar: Add to phone calendar
+to_calendar_help: Downloads a file. Open it and your calendar app adds these days.
+json: Data as JSON
+optional_title: Optional holidays
+optional_help: Offices do not close. Employees may choose a few of these.
+type_public: Public holiday
+type_weekend: Falls on a weekly off
+type_state: By separate state order
+type_bank: Banks only
+type_optional: Optional
+moon: Date may change with the moon
+only_for: "Only for: {who}"
+source: Where this list comes from
+order: "Order {number}, {date}, {by}"
+official: Government order
+read_from: Page where the list was read
+checked_official: Read in the government's own order.
+checked_copy: Read in a copy of the order, not on the government's site. Please check important dates.
+checked_news: Read in news reports or on websites. The order itself has not been checked, so please confirm important dates.
+wrong: Is a date wrong? Tell us
+back: All states
+free: Free and open. No ads, no login, no tracking.
+code: Code and data on GitHub
+months: [January, February, March, April, May, June, July, August, September, October, November, December]
+days: { Sun: Sunday, Mon: Monday, Tue: Tuesday, Wed: Wednesday, Thu: Thursday, Fri: Friday, Sat: Saturday }

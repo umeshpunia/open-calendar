@@ -1,0 +1,39 @@
+# Every state and union territory. "IN" is the central government's own list.
+# A state shows up on the website once data/<year>/<code>.yaml exists.
+IN: { en: "Central government", hi: "केंद्र सरकार" }
+IN-AP: { en: "Andhra Pradesh", hi: "आंध्र प्रदेश" }
+IN-AR: { en: "Arunachal Pradesh", hi: "अरुणाचल प्रदेश" }
+IN-AS: { en: "Assam", hi: "असम" }
+IN-BR: { en: "Bihar", hi: "बिहार" }
+IN-CG: { en: "Chhattisgarh", hi: "छत्तीसगढ़" }
+IN-GA: { en: "Goa", hi: "गोवा" }
+IN-GJ: { en: "Gujarat", hi: "गुजरात" }
+IN-HR: { en: "Haryana", hi: "हरियाणा" }
+IN-HP: { en: "Himachal Pradesh", hi: "हिमाचल प्रदेश" }
+IN-JH: { en: "Jharkhand", hi: "झारखंड" }
+IN-KA: { en: "Karnataka", hi: "कर्नाटक" }
+IN-KL: { en: "Kerala", hi: "केरल" }
+IN-MP: { en: "Madhya Pradesh", hi: "मध्य प्रदेश" }
+IN-MH: { en: "Maharashtra", hi: "महाराष्ट्र" }
+IN-MN: { en: "Manipur", hi: "मणिपुर" }
+IN-ML: { en: "Meghalaya", hi: "मेघालय" }
+IN-MZ: { en: "Mizoram", hi: "मिज़ोरम" }
+IN-NL: { en: "Nagaland", hi: "नागालैंड" }
+IN-OD: { en: "Odisha", hi: "ओडिशा" }
+IN-PB: { en: "Punjab", hi: "पंजाब" }
+IN-RJ: { en: "Rajasthan", hi: "राजस्थान" }
+IN-SK: { en: "Sikkim", hi: "सिक्किम" }
+IN-TN: { en: "Tamil Nadu", hi: "तमिलनाडु" }
+IN-TS: { en: "Telangana", hi: "तेलंगाना" }
+IN-TR: { en: "Tripura", hi: "त्रिपुरा" }
+IN-UP: { en: "Uttar Pradesh", hi: "उत्तर प्रदेश" }
+IN-UK: { en: "Uttarakhand", hi: "उत्तराखंड" }
+IN-WB: { en: "West Bengal", hi: "पश्चिम बंगाल" }
+IN-AN: { en: "Andaman and Nicobar Islands", hi: "अंडमान और निकोबार द्वीपसमूह" }
+IN-CH: { en: "Chandigarh", hi: "चंडीगढ़" }
+IN-DH: { en: "Dadra and Nagar Haveli and Daman and Diu", hi: "दादरा और नगर हवेली तथा दमन और दीव" }
+IN-DL: { en: "Delhi", hi: "दिल्ली" }
+IN-JK: { en: "Jammu and Kashmir", hi: "जम्मू और कश्मीर" }
+IN-LA: { en: "Ladakh", hi: "लद्दाख" }
+IN-LD: { en: "Lakshadweep", hi: "लक्षद्वीप" }
+IN-PY: { en: "Puducherry", hi: "पुडुचेरी" }

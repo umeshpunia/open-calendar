@@ -1,0 +1,268 @@
+# Uttar Pradesh, 2027
+state: IN-UP
+year: 2027
+order:
+  number: "not found yet"
+  date: 2026-11-17
+  issued_by: General Administration Department, Government of Uttar Pradesh
+  read_from: https://www.updatemarts.com/2026/12/2027-up-sarkari-chhutti-2027.html
+  checked: news
+  note: "Read in two news reports. They agree except for 25 July, which one calls Chehlum and the other Hartalika Teej. The order itself was not found."
+holidays:
+  - date: 2027-01-01
+    day: Fri
+    name: new-year
+    type: optional
+  - date: 2027-01-14
+    day: Thu
+    name: makar-sankranti
+    type: public
+  - date: 2027-01-15
+    day: Fri
+    name: guru-gobind-singh-jayanti
+    type: state
+  - date: 2027-01-24
+    day: Sun
+    name: karpoori-thakur-jayanti
+    type: optional
+  - date: 2027-01-24
+    day: Sun
+    name: shab-e-barat
+    type: optional
+    moon: true
+  - date: 2027-01-26
+    day: Tue
+    name: republic-day
+    type: public
+  - date: 2027-02-11
+    day: Thu
+    name: basant-panchami
+    type: optional
+  - date: 2027-02-20
+    day: Sat
+    name: guru-ravidas-jayanti
+    type: public
+  - date: 2027-03-05
+    day: Fri
+    name: jamat-ul-vida
+    type: optional
+    moon: true
+  - date: 2027-03-06
+    day: Sat
+    name: maha-shivratri
+    type: public
+  - date: 2027-03-10
+    day: Wed
+    name: eid-ul-fitr
+    type: public
+    moon: true
+  - date: 2027-03-11
+    day: Thu
+    name: eid-ul-fitr-second-day
+    type: optional
+    moon: true
+  - date: 2027-03-22
+    day: Mon
+    name: holika-dahan
+    type: public
+  - date: 2027-03-23
+    day: Tue
+    name: holi
+    type: public
+  - date: 2027-03-24
+    day: Wed
+    name: holi-second-day
+    type: optional
+  - date: 2027-03-26
+    day: Fri
+    name: good-friday
+    type: public
+  - date: 2027-03-27
+    day: Sat
+    name: easter-saturday
+    type: optional
+  - date: 2027-03-29
+    day: Mon
+    name: easter-monday
+    type: optional
+  - date: 2027-04-01
+    day: Thu
+    name: bank-closing
+    type: bank
+    only_for: "Banks and treasuries"
+  - date: 2027-04-05
+    day: Mon
+    name: kashyap-nishad-jayanti
+    type: optional
+  - date: 2027-04-07
+    day: Wed
+    name: cheti-chand
+    type: optional
+  - date: 2027-04-14
+    day: Wed
+    name: ambedkar-jayanti
+    type: public
+  - date: 2027-04-15
+    day: Thu
+    name: ram-navami
+    type: public
+  - date: 2027-04-17
+    day: Sat
+    name: chandrashekhar-jayanti
+    type: optional
+  - date: 2027-04-19
+    day: Mon
+    name: mahavir-jayanti
+    type: public
+  - date: 2027-05-08
+    day: Sat
+    name: parshuram-jayanti
+    type: optional
+  - date: 2027-05-09
+    day: Sun
+    name: maharana-pratap-jayanti
+    type: optional
+  - date: 2027-05-17
+    day: Mon
+    name: eid-ul-zuha
+    type: public
+    moon: true
+  - date: 2027-05-18
+    day: Tue
+    name: eid-ul-zuha-second-day
+    type: optional
+    moon: true
+  - date: 2027-05-20
+    day: Thu
+    name: buddha-purnima
+    type: public
+  - date: 2027-06-15
+    day: Tue
+    name: muharram
+    type: optional
+    moon: true
+  - date: 2027-06-16
+    day: Wed
+    name: muharram
+    type: public
+    moon: true
+  - date: 2027-07-25
+    day: Sun
+    name: chehlum
+    type: optional
+    moon: true
+  - date: 2027-08-15
+    day: Sun
+    name: eid-e-milad
+    type: public
+    moon: true
+  - date: 2027-08-15
+    day: Sun
+    name: independence-day
+    type: public
+  - date: 2027-08-17
+    day: Tue
+    name: raksha-bandhan
+    type: public
+  - date: 2027-08-24
+    day: Tue
+    name: janmashtami
+    type: public
+  - date: 2027-09-14
+    day: Tue
+    name: anant-chaturdashi
+    type: optional
+  - date: 2027-09-17
+    day: Fri
+    name: vishwakarma-puja
+    type: optional
+  - date: 2027-09-30
+    day: Thu
+    name: agrasen-jayanti
+    type: optional
+  - date: 2027-10-02
+    day: Sat
+    name: gandhi-jayanti
+    type: public
+  - date: 2027-10-07
+    day: Thu
+    name: durga-ashtami
+    type: optional
+  - date: 2027-10-08
+    day: Fri
+    name: durga-navami
+    type: public
+  - date: 2027-10-09
+    day: Sat
+    name: dussehra
+    type: public
+  - date: 2027-10-15
+    day: Fri
+    name: valmiki-jayanti
+    type: state
+  - date: 2027-10-28
+    day: Thu
+    name: narak-chaturdashi
+    type: optional
+  - date: 2027-10-29
+    day: Fri
+    name: diwali
+    type: public
+  - date: 2027-10-30
+    day: Sat
+    name: govardhan-puja
+    type: public
+  - date: 2027-10-31
+    day: Sun
+    name: bhai-dooj
+    type: public
+  - date: 2027-10-31
+    day: Sun
+    name: chitragupta-jayanti
+    type: public
+  - date: 2027-10-31
+    day: Sun
+    name: patel-narendra-dev-jayanti
+    type: optional
+  - date: 2027-11-04
+    day: Thu
+    name: chhath-puja
+    type: optional
+  - date: 2027-11-14
+    day: Sun
+    name: guru-nanak-jayanti
+    type: public
+  - date: 2027-11-14
+    day: Sun
+    name: kartik-purnima
+    type: public
+  - date: 2027-11-16
+    day: Tue
+    name: uda-devi-martyrdom
+    type: optional
+  - date: 2027-11-24
+    day: Wed
+    name: guru-tegh-bahadur-martyrdom
+    type: state
+  - date: 2027-12-05
+    day: Sun
+    name: urs-ajmer
+    type: optional
+    moon: true
+  - date: 2027-12-12
+    day: Sun
+    name: hazrat-ali-jayanti
+    type: public
+    moon: true
+  - date: 2027-12-23
+    day: Thu
+    name: charan-singh-jayanti
+    type: optional
+  - date: 2027-12-24
+    day: Fri
+    name: christmas-eve
+    type: optional
+  - date: 2027-12-25
+    day: Sat
+    name: christmas
+    type: public

@@ -1,0 +1,243 @@
+# West Bengal, 2027
+state: IN-WB
+year: 2027
+order:
+  number: "4418-F(P2)"
+  date: 2026-12-03
+  issued_by: Finance Department, Government of West Bengal
+  read_from: https://wbpay.in/wp-content/uploads/2026/12/4418-fp2-west-bengal-holiday-list-2027.pdf
+  checked: copy
+  note: "Read in a copy of the order on wbpay.in. Karam Puja's date is to be announced later."
+holidays:
+  - date: 2027-01-01
+    day: Fri
+    name: new-year
+    type: public
+  - date: 2027-01-12
+    day: Tue
+    name: vivekananda-jayanti
+    type: public
+  - date: 2027-01-15
+    day: Fri
+    name: guru-gobind-singh-jayanti
+    type: optional
+    only_for: "Sikh employees"
+  - date: 2027-01-23
+    day: Sat
+    name: netaji-jayanti
+    type: public
+  - date: 2027-01-24
+    day: Sun
+    name: shab-e-barat
+    type: weekend
+    moon: true
+  - date: 2027-01-26
+    day: Tue
+    name: republic-day
+    type: public
+  - date: 2027-02-11
+    day: Thu
+    name: basant-panchami
+    type: public
+  - date: 2027-02-14
+    day: Sun
+    name: panchanan-barma-jayanti
+    type: weekend
+  - date: 2027-02-20
+    day: Sat
+    name: bir-chilarai-jayanti
+    type: state
+    only_for: "North Bengal districts"
+  - date: 2027-02-20
+    day: Sat
+    name: guru-ravidas-jayanti
+    type: optional
+    only_for: "Followers of Guru Ravidas"
+  - date: 2027-03-06
+    day: Sat
+    name: maha-shivratri
+    type: state
+  - date: 2027-03-10
+    day: Wed
+    name: eid-ul-fitr
+    type: public
+    moon: true
+  - date: 2027-03-22
+    day: Mon
+    name: dol-yatra
+    type: public
+  - date: 2027-03-23
+    day: Tue
+    name: holi
+    type: state
+  - date: 2027-03-26
+    day: Fri
+    name: good-friday
+    type: public
+  - date: 2027-03-27
+    day: Sat
+    name: easter-saturday
+    type: optional
+    only_for: "Christian employees"
+  - date: 2027-04-01
+    day: Thu
+    name: bank-closing
+    type: bank
+    only_for: "Banks"
+  - date: 2027-04-04
+    day: Sun
+    name: harichand-thakur-jayanti
+    type: weekend
+  - date: 2027-04-14
+    day: Wed
+    name: ambedkar-jayanti
+    type: public
+  - date: 2027-04-15
+    day: Thu
+    name: bengali-new-year
+    type: public
+  - date: 2027-04-15
+    day: Thu
+    name: ram-navami
+    type: public
+  - date: 2027-04-19
+    day: Mon
+    name: mahavir-jayanti
+    type: public
+  - date: 2027-05-01
+    day: Sat
+    name: may-day
+    type: public
+  - date: 2027-05-09
+    day: Sun
+    name: rabindranath-tagore-jayanti
+    type: weekend
+  - date: 2027-05-17
+    day: Mon
+    name: eid-ul-zuha
+    type: public
+    moon: true
+  - date: 2027-05-20
+    day: Thu
+    name: buddha-purnima
+    type: public
+  - date: 2027-06-16
+    day: Wed
+    name: muharram
+    type: public
+    moon: true
+  - date: 2027-06-30
+    day: Wed
+    name: hul-diwas
+    type: optional
+    only_for: "Santhal employees"
+  - date: 2027-07-05
+    day: Mon
+    name: rath-yatra
+    type: state
+  - date: 2027-07-06
+    day: Tue
+    name: syama-prasad-mookerjee-jayanti
+    type: public
+  - date: 2027-07-13
+    day: Tue
+    name: bhanu-bhakta-jayanti
+    type: state
+    only_for: "Darjeeling and Kalimpong"
+  - date: 2027-08-15
+    day: Sun
+    name: eid-e-milad
+    type: weekend
+    moon: true
+  - date: 2027-08-15
+    day: Sun
+    name: independence-day
+    type: weekend
+  - date: 2027-08-17
+    day: Tue
+    name: raksha-bandhan
+    type: state
+  - date: 2027-08-25
+    day: Wed
+    name: janmashtami
+    type: public
+  - date: 2027-09-17
+    day: Fri
+    name: vishwakarma-puja
+    type: state
+  - date: 2027-09-29
+    day: Wed
+    name: mahalaya
+    type: public
+  - date: 2027-10-02
+    day: Sat
+    name: gandhi-jayanti
+    type: public
+  - date: 2027-10-05
+    day: Tue
+    name: durga-shashthi
+    type: state
+  - date: 2027-10-06
+    day: Wed
+    name: durga-saptami
+    type: public
+  - date: 2027-10-07
+    day: Thu
+    name: durga-ashtami
+    type: public
+  - date: 2027-10-08
+    day: Fri
+    name: durga-navami
+    type: public
+  - date: 2027-10-09
+    day: Sat
+    name: durga-navami
+    type: public
+  - date: 2027-10-10
+    day: Sun
+    name: durga-dashami
+    type: weekend
+  - date: 2027-10-11
+    day: Mon
+    name: durga-puja-extra
+    type: state
+  - date: 2027-10-15
+    day: Fri
+    name: lakshmi-puja
+    type: public
+  - date: 2027-10-28
+    day: Thu
+    name: kali-puja
+    type: public
+  - date: 2027-10-29
+    day: Fri
+    name: kali-puja-extra
+    type: state
+  - date: 2027-10-31
+    day: Sun
+    name: bhai-dooj
+    type: weekend
+  - date: 2027-11-04
+    day: Thu
+    name: chhath-puja
+    type: public
+  - date: 2027-11-05
+    day: Fri
+    name: chhath-puja-extra
+    type: state
+  - date: 2027-11-14
+    day: Sun
+    name: guru-nanak-jayanti
+    type: weekend
+  - date: 2027-11-14
+    day: Sun
+    name: parshwanath-rath-yatra
+    type: weekend
+  - date: 2027-11-15
+    day: Mon
+    name: birsa-munda-jayanti
+    type: state
+  - date: 2027-12-25
+    day: Sat
+    name: christmas
+    type: public

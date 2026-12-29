@@ -1,0 +1,16 @@
+name: A date is wrong / तारीख गलत है
+description: Tell us which date to fix
+labels: [data]
+body:
+  - type: input
+    id: state
+    attributes: { label: State and year / राज्य और साल, placeholder: Haryana 2027 }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "What is wrong, and what is right? / क्या गलत है और सही क्या है?" }
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: Link to the order or page / आदेश या पेज का लिंक, placeholder: "https://" }
+    validations: { required: true }

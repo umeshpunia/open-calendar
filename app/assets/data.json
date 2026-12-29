@@ -1,0 +1,1996 @@
+{
+ "names": {
+  "en": {
+   "agrasen-jayanti": "Maharaja Agrasen Jayanti",
+   "ambedkar-jayanti": "Dr. B. R. Ambedkar Jayanti",
+   "anant-chaturdashi": "Anant Chaturdashi",
+   "ayudha-puja": "Ayudha Puja",
+   "bank-closing": "Annual closing of bank accounts",
+   "basant-panchami": "Basant Panchami",
+   "bengali-new-year": "Bengali New Year's Day",
+   "bhai-dooj": "Bhai Dooj",
+   "bhanu-bhakta-jayanti": "Poet Bhanu Bhakta Jayanti",
+   "bir-chilarai-jayanti": "Bir Chilarai Jayanti",
+   "birsa-munda-jayanti": "Birsa Munda Jayanti",
+   "bohag-bihu": "Bohag Bihu",
+   "buddha-purnima": "Buddha Purnima",
+   "chaitra-shukladi": "Chaitra Shukladi, Gudi Padwa, Ugadi, Cheti Chand",
+   "chandrashekhar-jayanti": "Chandrashekhar Jayanti",
+   "charan-singh-jayanti": "Chaudhary Charan Singh Jayanti",
+   "chehlum": "Chehlum",
+   "cheti-chand": "Cheti Chand",
+   "chhath-puja": "Chhath Puja",
+   "chhath-puja-extra": "Additional day for Chhath Puja",
+   "chitragupta-jayanti": "Chitragupta Jayanti",
+   "christmas": "Christmas",
+   "christmas-eve": "Christmas Eve",
+   "dayanand-saraswati-jayanti": "Maharishi Dayanand Saraswati Jayanti",
+   "diwali": "Diwali",
+   "diwali-balipratipada": "Diwali (Balipratipada)",
+   "dol-yatra": "Dol Yatra",
+   "durga-ashtami": "Durga Puja (Maha Ashtami)",
+   "durga-dashami": "Durga Puja (Dashami)",
+   "durga-navami": "Durga Puja (Maha Navami)",
+   "durga-puja-extra": "Additional day for Durga Puja",
+   "durga-saptami": "Durga Puja (Maha Saptami)",
+   "durga-shashthi": "Durga Puja (Maha Shashthi)",
+   "dussehra": "Dussehra (Vijayadashami)",
+   "easter-monday": "Easter Monday",
+   "easter-saturday": "Easter Saturday",
+   "easter-sunday": "Easter Sunday",
+   "eid-e-milad": "Eid-e-Milad (Milad-un-Nabi)",
+   "eid-ul-fitr": "Eid-ul-Fitr",
+   "eid-ul-fitr-second-day": "Eid-ul-Fitr (second day)",
+   "eid-ul-zuha": "Eid-ul-Zuha (Bakrid)",
+   "eid-ul-zuha-second-day": "Eid-ul-Zuha (second day)",
+   "gandhi-jayanti": "Mahatma Gandhi Jayanti",
+   "ganesh-chaturthi": "Ganesh Chaturthi",
+   "good-friday": "Good Friday",
+   "govardhan-puja": "Govardhan Puja",
+   "gudi-padwa": "Gudi Padwa",
+   "guru-arjan-dev-martyrdom": "Guru Arjan Dev Martyrdom Day",
+   "guru-brahmanand-jayanti": "Guru Brahmanand Jayanti",
+   "guru-gobind-singh-jayanti": "Guru Gobind Singh Jayanti",
+   "guru-nanak-jayanti": "Guru Nanak Jayanti",
+   "guru-ravidas-jayanti": "Guru Ravidas Jayanti",
+   "guru-tegh-bahadur-martyrdom": "Guru Tegh Bahadur Martyrdom Day",
+   "harichand-thakur-jayanti": "Harichand Thakur Jayanti",
+   "hariyali-teej": "Hariyali Teej",
+   "haryana-day": "Haryana Day",
+   "haryana-war-heroes-day": "Haryana War Heroes' Martyrdom Day",
+   "hazrat-ali-jayanti": "Hazrat Ali's Birthday",
+   "holi": "Holi",
+   "holi-second-day": "Holi (second day)",
+   "holika-dahan": "Holika Dahan",
+   "hul-diwas": "Hul Diwas",
+   "independence-day": "Independence Day",
+   "jamat-ul-vida": "Jamat-ul-Vida",
+   "janmashtami": "Janmashtami",
+   "kabir-jayanti": "Sant Kabir Jayanti",
+   "kali-puja": "Kali Puja",
+   "kali-puja-extra": "Additional day for Kali Puja",
+   "karpoori-thakur-jayanti": "Karpoori Thakur Jayanti",
+   "kartik-purnima": "Kartik Purnima",
+   "karva-chauth": "Karva Chauth",
+   "kashyap-nishad-jayanti": "Maharishi Kashyap and Nishad Raj Guha Jayanti",
+   "lakshmi-puja": "Lakshmi Puja",
+   "maha-shivratri": "Maha Shivratri",
+   "mahalaya": "Mahalaya",
+   "maharana-pratap-jayanti": "Maharana Pratap Jayanti",
+   "maharashtra-day": "Maharashtra Day",
+   "maharishi-kashyap-jayanti": "Maharishi Kashyap Jayanti",
+   "mahavir-jayanti": "Mahavir Jayanti",
+   "makar-sankranti": "Makar Sankranti",
+   "may-day": "May Day",
+   "muharram": "Muharram",
+   "narak-chaturdashi": "Narak Chaturdashi",
+   "netaji-jayanti": "Netaji Subhas Chandra Bose Jayanti",
+   "new-year": "New Year's Day",
+   "onam": "Onam",
+   "panchanan-barma-jayanti": "Thakur Panchanan Barma Jayanti",
+   "parshuram-jayanti": "Parshuram Jayanti",
+   "parshwanath-rath-yatra": "Parshwanath Rath Yatra",
+   "parsi-new-year": "Parsi New Year",
+   "patel-narendra-dev-jayanti": "Sardar Patel and Acharya Narendra Dev Jayanti",
+   "pongal": "Pongal",
+   "rabindranath-tagore-jayanti": "Rabindranath Tagore Jayanti",
+   "raksha-bandhan": "Raksha Bandhan",
+   "ram-navami": "Ram Navami",
+   "rath-yatra": "Rath Yatra",
+   "republic-day": "Republic Day",
+   "shab-e-barat": "Shab-e-Barat",
+   "shaheedi-diwas-bhagat-singh": "Martyrdom Day of Bhagat Singh, Rajguru and Sukhdev",
+   "shivaji-jayanti": "Chhatrapati Shivaji Maharaj Jayanti",
+   "sir-chhotu-ram-jayanti": "Sir Chhotu Ram Jayanti",
+   "syama-prasad-mookerjee-jayanti": "Dr. Syama Prasad Mookerjee Jayanti",
+   "tamil-new-year": "Tamil New Year's Day",
+   "telugu-new-year": "Telugu New Year's Day",
+   "thai-poosam": "Thai Poosam",
+   "thiruvalluvar-day": "Thiruvalluvar Day",
+   "uda-devi-martyrdom": "Uda Devi Martyrdom Day",
+   "udham-singh-jayanti": "Shaheed Udham Singh Jayanti",
+   "udham-singh-martyrdom": "Shaheed Udham Singh Martyrdom Day",
+   "urs-ajmer": "Urs of Khwaja Moinuddin Chishti",
+   "uzhavar-thirunal": "Uzhavar Thirunal",
+   "vaisakhi": "Vaisakhi",
+   "valmiki-jayanti": "Maharishi Valmiki Jayanti",
+   "vishwakarma-day": "Vishwakarma Day",
+   "vishwakarma-puja": "Vishwakarma Puja",
+   "vivekananda-jayanti": "Swami Vivekananda Jayanti"
+  },
+  "hi": {
+   "agrasen-jayanti": "महाराजा अग्रसेन जयंती",
+   "ambedkar-jayanti": "डॉ. भीमराव आंबेडकर जयंती",
+   "anant-chaturdashi": "अनंत चतुर्दशी",
+   "ayudha-puja": "आयुध पूजा",
+   "bank-closing": "बैंक खातों की वार्षिक बंदी",
+   "basant-panchami": "बसंत पंचमी",
+   "bengali-new-year": "बांग्ला नव वर्ष",
+   "bhai-dooj": "भाई दूज",
+   "bhanu-bhakta-jayanti": "कवि भानु भक्त जयंती",
+   "bir-chilarai-jayanti": "बीर चिलाराय जयंती",
+   "birsa-munda-jayanti": "बिरसा मुंडा जयंती",
+   "bohag-bihu": "बोहाग बिहू",
+   "buddha-purnima": "बुद्ध पूर्णिमा",
+   "chaitra-shukladi": "चैत्र शुक्लादि, गुड़ी पड़वा, उगादि, चेटी चंड",
+   "chandrashekhar-jayanti": "चंद्रशेखर जयंती",
+   "charan-singh-jayanti": "चौधरी चरण सिंह जयंती",
+   "chehlum": "चेहल्लुम",
+   "cheti-chand": "चेटी चंड",
+   "chhath-puja": "छठ पूजा",
+   "chhath-puja-extra": "छठ पूजा का अतिरिक्त दिन",
+   "chitragupta-jayanti": "चित्रगुप्त जयंती",
+   "christmas": "क्रिसमस",
+   "christmas-eve": "क्रिसमस की पूर्व संध्या",
+   "dayanand-saraswati-jayanti": "महर्षि दयानंद सरस्वती जयंती",
+   "diwali": "दीपावली",
+   "diwali-balipratipada": "दीपावली (बलिप्रतिपदा)",
+   "dol-yatra": "दोल यात्रा",
+   "durga-ashtami": "दुर्गा पूजा (महाअष्टमी)",
+   "durga-dashami": "दुर्गा पूजा (दशमी)",
+   "durga-navami": "दुर्गा पूजा (महानवमी)",
+   "durga-puja-extra": "दुर्गा पूजा का अतिरिक्त दिन",
+   "durga-saptami": "दुर्गा पूजा (महासप्तमी)",
+   "durga-shashthi": "दुर्गा पूजा (महाषष्ठी)",
+   "dussehra": "दशहरा (विजयादशमी)",
+   "easter-monday": "ईस्टर सोमवार",
+   "easter-saturday": "ईस्टर शनिवार",
+   "easter-sunday": "ईस्टर रविवार",
+   "eid-e-milad": "ईद-ए-मिलाद (मिलाद-उन-नबी)",
+   "eid-ul-fitr": "ईद-उल-फ़ित्र",
+   "eid-ul-fitr-second-day": "ईद-उल-फ़ित्र (दूसरा दिन)",
+   "eid-ul-zuha": "ईद-उल-ज़ुहा (बकरीद)",
+   "eid-ul-zuha-second-day": "ईद-उल-ज़ुहा (दूसरा दिन)",
+   "gandhi-jayanti": "महात्मा गांधी जयंती",
+   "ganesh-chaturthi": "गणेश चतुर्थी",
+   "good-friday": "गुड फ्राइडे",
+   "govardhan-puja": "गोवर्धन पूजा",
+   "gudi-padwa": "गुड़ी पड़वा",
+   "guru-arjan-dev-martyrdom": "गुरु अर्जन देव शहीदी दिवस",
+   "guru-brahmanand-jayanti": "गुरु ब्रह्मानंद जयंती",
+   "guru-gobind-singh-jayanti": "गुरु गोबिंद सिंह जयंती",
+   "guru-nanak-jayanti": "गुरु नानक जयंती",
+   "guru-ravidas-jayanti": "गुरु रविदास जयंती",
+   "guru-tegh-bahadur-martyrdom": "गुरु तेग बहादुर शहीदी दिवस",
+   "harichand-thakur-jayanti": "हरिचंद ठाकुर जयंती",
+   "hariyali-teej": "हरियाली तीज",
+   "haryana-day": "हरियाणा दिवस",
+   "haryana-war-heroes-day": "हरियाणा वीर एवं शहीदी दिवस",
+   "hazrat-ali-jayanti": "हज़रत अली का जन्मदिन",
+   "holi": "होली",
+   "holi-second-day": "होली (दूसरा दिन)",
+   "holika-dahan": "होलिका दहन",
+   "hul-diwas": "हूल दिवस",
+   "independence-day": "स्वतंत्रता दिवस",
+   "jamat-ul-vida": "जमात-उल-विदा",
+   "janmashtami": "जन्माष्टमी",
+   "kabir-jayanti": "संत कबीर जयंती",
+   "kali-puja": "काली पूजा",
+   "kali-puja-extra": "काली पूजा का अतिरिक्त दिन",
+   "karpoori-thakur-jayanti": "कर्पूरी ठाकुर जयंती",
+   "kartik-purnima": "कार्तिक पूर्णिमा",
+   "karva-chauth": "करवा चौथ",
+   "kashyap-nishad-jayanti": "महर्षि कश्यप एवं निषादराज गुह जयंती",
+   "lakshmi-puja": "लक्ष्मी पूजा",
+   "maha-shivratri": "महाशिवरात्रि",
+   "mahalaya": "महालया",
+   "maharana-pratap-jayanti": "महाराणा प्रताप जयंती",
+   "maharashtra-day": "महाराष्ट्र दिवस",
+   "maharishi-kashyap-jayanti": "महर्षि कश्यप जयंती",
+   "mahavir-jayanti": "महावीर जयंती",
+   "makar-sankranti": "मकर संक्रांति",
+   "may-day": "मई दिवस",
+   "muharram": "मुहर्रम",
+   "narak-chaturdashi": "नरक चतुर्दशी",
+   "netaji-jayanti": "नेताजी सुभाष चंद्र बोस जयंती",
+   "new-year": "नव वर्ष",
+   "onam": "ओणम",
+   "panchanan-barma-jayanti": "ठाकुर पंचानन बर्मा जयंती",
+   "parshuram-jayanti": "परशुराम जयंती",
+   "parshwanath-rath-yatra": "पार्श्वनाथ रथ यात्रा",
+   "parsi-new-year": "पारसी नव वर्ष",
+   "patel-narendra-dev-jayanti": "सरदार पटेल एवं आचार्य नरेंद्र देव जयंती",
+   "pongal": "पोंगल",
+   "rabindranath-tagore-jayanti": "रवींद्रनाथ टैगोर जयंती",
+   "raksha-bandhan": "रक्षाबंधन",
+   "ram-navami": "राम नवमी",
+   "rath-yatra": "रथ यात्रा",
+   "republic-day": "गणतंत्र दिवस",
+   "shab-e-barat": "शब-ए-बारात",
+   "shaheedi-diwas-bhagat-singh": "भगत सिंह, राजगुरु और सुखदेव शहीदी दिवस",
+   "shivaji-jayanti": "छत्रपति शिवाजी महाराज जयंती",
+   "sir-chhotu-ram-jayanti": "सर छोटू राम जयंती",
+   "syama-prasad-mookerjee-jayanti": "डॉ. श्यामा प्रसाद मुखर्जी जयंती",
+   "tamil-new-year": "तमिल नव वर्ष",
+   "telugu-new-year": "तेलुगु नव वर्ष",
+   "thai-poosam": "तई पूसम",
+   "thiruvalluvar-day": "तिरुवल्लुवर दिवस",
+   "uda-devi-martyrdom": "वीरांगना ऊदा देवी शहीद दिवस",
+   "udham-singh-jayanti": "शहीद ऊधम सिंह जयंती",
+   "udham-singh-martyrdom": "शहीद ऊधम सिंह शहीदी दिवस",
+   "urs-ajmer": "ख्वाजा मोइनुद्दीन चिश्ती का उर्स",
+   "uzhavar-thirunal": "उझवर तिरुनाल",
+   "vaisakhi": "वैसाखी",
+   "valmiki-jayanti": "महर्षि वाल्मीकि जयंती",
+   "vishwakarma-day": "विश्वकर्मा दिवस",
+   "vishwakarma-puja": "विश्वकर्मा पूजा",
+   "vivekananda-jayanti": "स्वामी विवेकानंद जयंती"
+  }
+ },
+ "lists": [
+  {
+   "code": "IN",
+   "year": 2027,
+   "state": {
+    "en": "Central government",
+    "hi": "केंद्र सरकार"
+   },
+   "order": {
+    "number": "F. No. 12/2/2023-JCA",
+    "date": "2026-07",
+    "issued_by": "Department of Personnel and Training",
+    "official_url": "https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf",
+    "read_from": "https://dopt.gov.in/static/uploads/2026/08/2ffd159748162a48c025f7e6ca5807d5.pdf",
+    "checked": "official",
+    "note": "List for offices in Delhi and New Delhi. Elsewhere 14 days are fixed and 3 are chosen in each state."
+   },
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "day": "Fri",
+     "name": "new-year",
+     "type": "optional"
+    },
+    {
+     "date": "2027-01-14",
+     "day": "Thu",
+     "name": "makar-sankranti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-01-15",
+     "day": "Fri",
+     "name": "guru-gobind-singh-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-01-15",
+     "day": "Fri",
+     "name": "pongal",
+     "type": "optional"
+    },
+    {
+     "date": "2027-01-26",
+     "day": "Tue",
+     "name": "republic-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-02-11",
+     "day": "Thu",
+     "name": "basant-panchami",
+     "type": "optional"
+    },
+    {
+     "date": "2027-02-19",
+     "day": "Fri",
+     "name": "shivaji-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-02-20",
+     "day": "Sat",
+     "name": "guru-ravidas-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-03-02",
+     "day": "Tue",
+     "name": "dayanand-saraswati-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-03-05",
+     "day": "Fri",
+     "name": "jamat-ul-vida",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-03-06",
+     "day": "Sat",
+     "name": "maha-shivratri",
+     "type": "optional"
+    },
+    {
+     "date": "2027-03-10",
+     "day": "Wed",
+     "name": "eid-ul-fitr",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-03-22",
+     "day": "Mon",
+     "name": "dol-yatra",
+     "type": "optional"
+    },
+    {
+     "date": "2027-03-22",
+     "day": "Mon",
+     "name": "holika-dahan",
+     "type": "optional"
+    },
+    {
+     "date": "2027-03-23",
+     "day": "Tue",
+     "name": "holi",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-26",
+     "day": "Fri",
+     "name": "good-friday",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-28",
+     "day": "Sun",
+     "name": "easter-sunday",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-07",
+     "day": "Wed",
+     "name": "chaitra-shukladi",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "tamil-new-year",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "vaisakhi",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-15",
+     "day": "Thu",
+     "name": "ram-navami",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-15",
+     "day": "Thu",
+     "name": "bengali-new-year",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-15",
+     "day": "Thu",
+     "name": "bohag-bihu",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-19",
+     "day": "Mon",
+     "name": "mahavir-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-09",
+     "day": "Sun",
+     "name": "rabindranath-tagore-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-05-17",
+     "day": "Mon",
+     "name": "eid-ul-zuha",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-05-20",
+     "day": "Thu",
+     "name": "buddha-purnima",
+     "type": "public"
+    },
+    {
+     "date": "2027-06-16",
+     "day": "Wed",
+     "name": "muharram",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-07-05",
+     "day": "Mon",
+     "name": "rath-yatra",
+     "type": "optional"
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "eid-e-milad",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "independence-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "parsi-new-year",
+     "type": "optional"
+    },
+    {
+     "date": "2027-08-17",
+     "day": "Tue",
+     "name": "raksha-bandhan",
+     "type": "optional"
+    },
+    {
+     "date": "2027-08-25",
+     "day": "Wed",
+     "name": "janmashtami",
+     "type": "public"
+    },
+    {
+     "date": "2027-09-04",
+     "day": "Sat",
+     "name": "ganesh-chaturthi",
+     "type": "optional"
+    },
+    {
+     "date": "2027-09-12",
+     "day": "Sun",
+     "name": "onam",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-02",
+     "day": "Sat",
+     "name": "gandhi-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-06",
+     "day": "Wed",
+     "name": "durga-saptami",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-07",
+     "day": "Thu",
+     "name": "durga-ashtami",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-08",
+     "day": "Fri",
+     "name": "durga-navami",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-09",
+     "day": "Sat",
+     "name": "dussehra",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-15",
+     "day": "Fri",
+     "name": "valmiki-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-18",
+     "day": "Mon",
+     "name": "karva-chauth",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-28",
+     "day": "Thu",
+     "name": "narak-chaturdashi",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-29",
+     "day": "Fri",
+     "name": "diwali",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-30",
+     "day": "Sat",
+     "name": "govardhan-puja",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-31",
+     "day": "Sun",
+     "name": "bhai-dooj",
+     "type": "optional"
+    },
+    {
+     "date": "2027-11-04",
+     "day": "Thu",
+     "name": "chhath-puja",
+     "type": "optional"
+    },
+    {
+     "date": "2027-11-14",
+     "day": "Sun",
+     "name": "guru-nanak-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-11-24",
+     "day": "Wed",
+     "name": "guru-tegh-bahadur-martyrdom",
+     "type": "optional"
+    },
+    {
+     "date": "2027-12-12",
+     "day": "Sun",
+     "name": "hazrat-ali-jayanti",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-12-24",
+     "day": "Fri",
+     "name": "christmas-eve",
+     "type": "optional"
+    },
+    {
+     "date": "2027-12-25",
+     "day": "Sat",
+     "name": "christmas",
+     "type": "public"
+    }
+   ]
+  },
+  {
+   "code": "IN-HR",
+   "year": 2027,
+   "state": {
+    "en": "Haryana",
+    "hi": "हरियाणा"
+   },
+   "order": {
+    "number": "28/67/2008-1HR-I",
+    "date": "2026-12-16",
+    "issued_by": "Human Resources Department, Government of Haryana",
+    "official_url": "https://csharyana.gov.in/wp-content/uploads/2026/12/Declaration-of-Holidays.pdf",
+    "read_from": "https://quicksarkari.com/haryana-holiday-list-2027/",
+    "checked": "news",
+    "note": "The official PDF is a scan and was not read. Read on a website that copied the list."
+   },
+   "holidays": [
+    {
+     "date": "2027-01-15",
+     "day": "Fri",
+     "name": "guru-gobind-singh-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-26",
+     "day": "Tue",
+     "name": "republic-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-02-11",
+     "day": "Thu",
+     "name": "basant-panchami",
+     "type": "public"
+    },
+    {
+     "date": "2027-02-11",
+     "day": "Thu",
+     "name": "sir-chhotu-ram-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-02-20",
+     "day": "Sat",
+     "name": "guru-ravidas-jayanti",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-03-02",
+     "day": "Tue",
+     "name": "dayanand-saraswati-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-03-06",
+     "day": "Sat",
+     "name": "maha-shivratri",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-03-10",
+     "day": "Wed",
+     "name": "eid-ul-fitr",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-03-23",
+     "day": "Tue",
+     "name": "holi",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-23",
+     "day": "Tue",
+     "name": "shaheedi-diwas-bhagat-singh",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-26",
+     "day": "Fri",
+     "name": "good-friday",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-01",
+     "day": "Thu",
+     "name": "bank-closing",
+     "type": "bank",
+     "only_for": "Banks"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "ambedkar-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "vaisakhi",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-15",
+     "day": "Thu",
+     "name": "ram-navami",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-19",
+     "day": "Mon",
+     "name": "mahavir-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-08",
+     "day": "Sat",
+     "name": "parshuram-jayanti",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-05-17",
+     "day": "Mon",
+     "name": "eid-ul-zuha",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-05-20",
+     "day": "Thu",
+     "name": "buddha-purnima",
+     "type": "optional"
+    },
+    {
+     "date": "2027-05-24",
+     "day": "Mon",
+     "name": "maharishi-kashyap-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-06-07",
+     "day": "Mon",
+     "name": "maharana-pratap-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-06-08",
+     "day": "Tue",
+     "name": "guru-arjan-dev-martyrdom",
+     "type": "optional"
+    },
+    {
+     "date": "2027-06-16",
+     "day": "Wed",
+     "name": "muharram",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-06-18",
+     "day": "Fri",
+     "name": "kabir-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-07-31",
+     "day": "Sat",
+     "name": "udham-singh-martyrdom",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-08-04",
+     "day": "Wed",
+     "name": "hariyali-teej",
+     "type": "optional"
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "independence-day",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "eid-e-milad",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-08-17",
+     "day": "Tue",
+     "name": "raksha-bandhan",
+     "type": "public"
+    },
+    {
+     "date": "2027-08-25",
+     "day": "Wed",
+     "name": "janmashtami",
+     "type": "public"
+    },
+    {
+     "date": "2027-09-23",
+     "day": "Thu",
+     "name": "haryana-war-heroes-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-09-30",
+     "day": "Thu",
+     "name": "agrasen-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-02",
+     "day": "Sat",
+     "name": "gandhi-jayanti",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-10-09",
+     "day": "Sat",
+     "name": "dussehra",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-10-15",
+     "day": "Fri",
+     "name": "valmiki-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-18",
+     "day": "Mon",
+     "name": "karva-chauth",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-29",
+     "day": "Fri",
+     "name": "diwali",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-30",
+     "day": "Sat",
+     "name": "vishwakarma-day",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-10-30",
+     "day": "Sat",
+     "name": "govardhan-puja",
+     "type": "optional"
+    },
+    {
+     "date": "2027-11-01",
+     "day": "Mon",
+     "name": "haryana-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-11-04",
+     "day": "Thu",
+     "name": "chhath-puja",
+     "type": "optional"
+    },
+    {
+     "date": "2027-11-14",
+     "day": "Sun",
+     "name": "guru-nanak-jayanti",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-12-03",
+     "day": "Fri",
+     "name": "guru-tegh-bahadur-martyrdom",
+     "type": "optional"
+    },
+    {
+     "date": "2027-12-24",
+     "day": "Fri",
+     "name": "guru-brahmanand-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-12-25",
+     "day": "Sat",
+     "name": "christmas",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-12-26",
+     "day": "Sun",
+     "name": "udham-singh-jayanti",
+     "type": "optional"
+    }
+   ]
+  },
+  {
+   "code": "IN-MH",
+   "year": 2027,
+   "state": {
+    "en": "Maharashtra",
+    "hi": "महाराष्ट्र"
+   },
+   "order": {
+    "number": "Sarvasu-1126/C.R.146/Japuk (29)",
+    "date": "2026-12-21",
+    "issued_by": "General Administration Department, Government of Maharashtra",
+    "read_from": "https://bombaychamber.com/wp-content/uploads/2026/12/Public-Holiday-2027.pdf",
+    "checked": "copy",
+    "note": "Read in a copy of the order on the Bombay Chamber's site."
+   },
+   "holidays": [
+    {
+     "date": "2027-01-26",
+     "day": "Tue",
+     "name": "republic-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-02-19",
+     "day": "Fri",
+     "name": "shivaji-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-06",
+     "day": "Sat",
+     "name": "maha-shivratri",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-10",
+     "day": "Wed",
+     "name": "eid-ul-fitr",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-03-22",
+     "day": "Mon",
+     "name": "holi-second-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-26",
+     "day": "Fri",
+     "name": "good-friday",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-01",
+     "day": "Thu",
+     "name": "bank-closing",
+     "type": "bank",
+     "only_for": "Banks"
+    },
+    {
+     "date": "2027-04-07",
+     "day": "Wed",
+     "name": "gudi-padwa",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "ambedkar-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-15",
+     "day": "Thu",
+     "name": "ram-navami",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-19",
+     "day": "Mon",
+     "name": "mahavir-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-01",
+     "day": "Sat",
+     "name": "maharashtra-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-17",
+     "day": "Mon",
+     "name": "eid-ul-zuha",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-05-20",
+     "day": "Thu",
+     "name": "buddha-purnima",
+     "type": "public"
+    },
+    {
+     "date": "2027-06-16",
+     "day": "Wed",
+     "name": "muharram",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "eid-e-milad",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "independence-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "parsi-new-year",
+     "type": "public"
+    },
+    {
+     "date": "2027-09-04",
+     "day": "Sat",
+     "name": "ganesh-chaturthi",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-02",
+     "day": "Sat",
+     "name": "gandhi-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-09",
+     "day": "Sat",
+     "name": "dussehra",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-29",
+     "day": "Fri",
+     "name": "diwali",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-30",
+     "day": "Sat",
+     "name": "diwali-balipratipada",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-31",
+     "day": "Sun",
+     "name": "bhai-dooj",
+     "type": "state",
+     "only_for": "State government offices and local bodies"
+    },
+    {
+     "date": "2027-11-14",
+     "day": "Sun",
+     "name": "guru-nanak-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-12-25",
+     "day": "Sat",
+     "name": "christmas",
+     "type": "public"
+    }
+   ]
+  },
+  {
+   "code": "IN-TN",
+   "year": 2027,
+   "state": {
+    "en": "Tamil Nadu",
+    "hi": "तमिलनाडु"
+   },
+   "order": {
+    "number": "G.O. (Ms.) No. 613",
+    "date": "2026-10-06",
+    "issued_by": "Public (Miscellaneous) Department, Government of Tamil Nadu",
+    "official_url": "https://cms.tn.gov.in/cms_migrated/document/GO/public_e_613_2026.pdf",
+    "read_from": "https://hrtailor.com/tamil-nadu-holiday-list-2027/",
+    "checked": "news",
+    "note": "The order could not be opened. Websites disagree about Milad-un-Nabi (15 August, 25 August or 15 September), so please check that one first."
+   },
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "day": "Fri",
+     "name": "new-year",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-15",
+     "day": "Fri",
+     "name": "pongal",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-16",
+     "day": "Sat",
+     "name": "thiruvalluvar-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-17",
+     "day": "Sun",
+     "name": "uzhavar-thirunal",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-22",
+     "day": "Fri",
+     "name": "thai-poosam",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-26",
+     "day": "Tue",
+     "name": "republic-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-10",
+     "day": "Wed",
+     "name": "eid-ul-fitr",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-03-26",
+     "day": "Fri",
+     "name": "good-friday",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-01",
+     "day": "Thu",
+     "name": "bank-closing",
+     "type": "bank",
+     "only_for": "Commercial and cooperative banks"
+    },
+    {
+     "date": "2027-04-07",
+     "day": "Wed",
+     "name": "telugu-new-year",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "ambedkar-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "tamil-new-year",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-19",
+     "day": "Mon",
+     "name": "mahavir-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-01",
+     "day": "Sat",
+     "name": "may-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-17",
+     "day": "Mon",
+     "name": "eid-ul-zuha",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-06-15",
+     "day": "Tue",
+     "name": "muharram",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "eid-e-milad",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "independence-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-08-25",
+     "day": "Wed",
+     "name": "janmashtami",
+     "type": "public"
+    },
+    {
+     "date": "2027-09-04",
+     "day": "Sat",
+     "name": "ganesh-chaturthi",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-02",
+     "day": "Sat",
+     "name": "gandhi-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-08",
+     "day": "Fri",
+     "name": "ayudha-puja",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-09",
+     "day": "Sat",
+     "name": "dussehra",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-28",
+     "day": "Thu",
+     "name": "diwali",
+     "type": "public"
+    },
+    {
+     "date": "2027-12-25",
+     "day": "Sat",
+     "name": "christmas",
+     "type": "public"
+    }
+   ]
+  },
+  {
+   "code": "IN-UP",
+   "year": 2027,
+   "state": {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   "order": {
+    "number": "not found yet",
+    "date": "2026-11-17",
+    "issued_by": "General Administration Department, Government of Uttar Pradesh",
+    "read_from": "https://www.updatemarts.com/2026/12/2027-up-sarkari-chhutti-2027.html",
+    "checked": "news",
+    "note": "Read in two news reports. They agree except for 25 July, which one calls Chehlum and the other Hartalika Teej. The order itself was not found."
+   },
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "day": "Fri",
+     "name": "new-year",
+     "type": "optional"
+    },
+    {
+     "date": "2027-01-14",
+     "day": "Thu",
+     "name": "makar-sankranti",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-15",
+     "day": "Fri",
+     "name": "guru-gobind-singh-jayanti",
+     "type": "state"
+    },
+    {
+     "date": "2027-01-24",
+     "day": "Sun",
+     "name": "karpoori-thakur-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-01-24",
+     "day": "Sun",
+     "name": "shab-e-barat",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-01-26",
+     "day": "Tue",
+     "name": "republic-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-02-11",
+     "day": "Thu",
+     "name": "basant-panchami",
+     "type": "optional"
+    },
+    {
+     "date": "2027-02-20",
+     "day": "Sat",
+     "name": "guru-ravidas-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-05",
+     "day": "Fri",
+     "name": "jamat-ul-vida",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-03-06",
+     "day": "Sat",
+     "name": "maha-shivratri",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-10",
+     "day": "Wed",
+     "name": "eid-ul-fitr",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-03-11",
+     "day": "Thu",
+     "name": "eid-ul-fitr-second-day",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-03-22",
+     "day": "Mon",
+     "name": "holika-dahan",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-23",
+     "day": "Tue",
+     "name": "holi",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-24",
+     "day": "Wed",
+     "name": "holi-second-day",
+     "type": "optional"
+    },
+    {
+     "date": "2027-03-26",
+     "day": "Fri",
+     "name": "good-friday",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-27",
+     "day": "Sat",
+     "name": "easter-saturday",
+     "type": "optional"
+    },
+    {
+     "date": "2027-03-29",
+     "day": "Mon",
+     "name": "easter-monday",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-01",
+     "day": "Thu",
+     "name": "bank-closing",
+     "type": "bank",
+     "only_for": "Banks and treasuries"
+    },
+    {
+     "date": "2027-04-05",
+     "day": "Mon",
+     "name": "kashyap-nishad-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-07",
+     "day": "Wed",
+     "name": "cheti-chand",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "ambedkar-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-15",
+     "day": "Thu",
+     "name": "ram-navami",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-17",
+     "day": "Sat",
+     "name": "chandrashekhar-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-04-19",
+     "day": "Mon",
+     "name": "mahavir-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-08",
+     "day": "Sat",
+     "name": "parshuram-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-05-09",
+     "day": "Sun",
+     "name": "maharana-pratap-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-05-17",
+     "day": "Mon",
+     "name": "eid-ul-zuha",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-05-18",
+     "day": "Tue",
+     "name": "eid-ul-zuha-second-day",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-05-20",
+     "day": "Thu",
+     "name": "buddha-purnima",
+     "type": "public"
+    },
+    {
+     "date": "2027-06-15",
+     "day": "Tue",
+     "name": "muharram",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-06-16",
+     "day": "Wed",
+     "name": "muharram",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-07-25",
+     "day": "Sun",
+     "name": "chehlum",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "eid-e-milad",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "independence-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-08-17",
+     "day": "Tue",
+     "name": "raksha-bandhan",
+     "type": "public"
+    },
+    {
+     "date": "2027-08-24",
+     "day": "Tue",
+     "name": "janmashtami",
+     "type": "public"
+    },
+    {
+     "date": "2027-09-14",
+     "day": "Tue",
+     "name": "anant-chaturdashi",
+     "type": "optional"
+    },
+    {
+     "date": "2027-09-17",
+     "day": "Fri",
+     "name": "vishwakarma-puja",
+     "type": "optional"
+    },
+    {
+     "date": "2027-09-30",
+     "day": "Thu",
+     "name": "agrasen-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-02",
+     "day": "Sat",
+     "name": "gandhi-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-07",
+     "day": "Thu",
+     "name": "durga-ashtami",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-08",
+     "day": "Fri",
+     "name": "durga-navami",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-09",
+     "day": "Sat",
+     "name": "dussehra",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-15",
+     "day": "Fri",
+     "name": "valmiki-jayanti",
+     "type": "state"
+    },
+    {
+     "date": "2027-10-28",
+     "day": "Thu",
+     "name": "narak-chaturdashi",
+     "type": "optional"
+    },
+    {
+     "date": "2027-10-29",
+     "day": "Fri",
+     "name": "diwali",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-30",
+     "day": "Sat",
+     "name": "govardhan-puja",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-31",
+     "day": "Sun",
+     "name": "bhai-dooj",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-31",
+     "day": "Sun",
+     "name": "chitragupta-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-31",
+     "day": "Sun",
+     "name": "patel-narendra-dev-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-11-04",
+     "day": "Thu",
+     "name": "chhath-puja",
+     "type": "optional"
+    },
+    {
+     "date": "2027-11-14",
+     "day": "Sun",
+     "name": "guru-nanak-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-11-14",
+     "day": "Sun",
+     "name": "kartik-purnima",
+     "type": "public"
+    },
+    {
+     "date": "2027-11-16",
+     "day": "Tue",
+     "name": "uda-devi-martyrdom",
+     "type": "optional"
+    },
+    {
+     "date": "2027-11-24",
+     "day": "Wed",
+     "name": "guru-tegh-bahadur-martyrdom",
+     "type": "state"
+    },
+    {
+     "date": "2027-12-05",
+     "day": "Sun",
+     "name": "urs-ajmer",
+     "type": "optional",
+     "moon": true
+    },
+    {
+     "date": "2027-12-12",
+     "day": "Sun",
+     "name": "hazrat-ali-jayanti",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-12-23",
+     "day": "Thu",
+     "name": "charan-singh-jayanti",
+     "type": "optional"
+    },
+    {
+     "date": "2027-12-24",
+     "day": "Fri",
+     "name": "christmas-eve",
+     "type": "optional"
+    },
+    {
+     "date": "2027-12-25",
+     "day": "Sat",
+     "name": "christmas",
+     "type": "public"
+    }
+   ]
+  },
+  {
+   "code": "IN-WB",
+   "year": 2027,
+   "state": {
+    "en": "West Bengal",
+    "hi": "पश्चिम बंगाल"
+   },
+   "order": {
+    "number": "4418-F(P2)",
+    "date": "2026-12-03",
+    "issued_by": "Finance Department, Government of West Bengal",
+    "read_from": "https://wbpay.in/wp-content/uploads/2026/12/4418-fp2-west-bengal-holiday-list-2027.pdf",
+    "checked": "copy",
+    "note": "Read in a copy of the order on wbpay.in. Karam Puja's date is to be announced later."
+   },
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "day": "Fri",
+     "name": "new-year",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-12",
+     "day": "Tue",
+     "name": "vivekananda-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-15",
+     "day": "Fri",
+     "name": "guru-gobind-singh-jayanti",
+     "type": "optional",
+     "only_for": "Sikh employees"
+    },
+    {
+     "date": "2027-01-23",
+     "day": "Sat",
+     "name": "netaji-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-01-24",
+     "day": "Sun",
+     "name": "shab-e-barat",
+     "type": "weekend",
+     "moon": true
+    },
+    {
+     "date": "2027-01-26",
+     "day": "Tue",
+     "name": "republic-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-02-11",
+     "day": "Thu",
+     "name": "basant-panchami",
+     "type": "public"
+    },
+    {
+     "date": "2027-02-14",
+     "day": "Sun",
+     "name": "panchanan-barma-jayanti",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-02-20",
+     "day": "Sat",
+     "name": "bir-chilarai-jayanti",
+     "type": "state",
+     "only_for": "North Bengal districts"
+    },
+    {
+     "date": "2027-02-20",
+     "day": "Sat",
+     "name": "guru-ravidas-jayanti",
+     "type": "optional",
+     "only_for": "Followers of Guru Ravidas"
+    },
+    {
+     "date": "2027-03-06",
+     "day": "Sat",
+     "name": "maha-shivratri",
+     "type": "state"
+    },
+    {
+     "date": "2027-03-10",
+     "day": "Wed",
+     "name": "eid-ul-fitr",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-03-22",
+     "day": "Mon",
+     "name": "dol-yatra",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-23",
+     "day": "Tue",
+     "name": "holi",
+     "type": "state"
+    },
+    {
+     "date": "2027-03-26",
+     "day": "Fri",
+     "name": "good-friday",
+     "type": "public"
+    },
+    {
+     "date": "2027-03-27",
+     "day": "Sat",
+     "name": "easter-saturday",
+     "type": "optional",
+     "only_for": "Christian employees"
+    },
+    {
+     "date": "2027-04-01",
+     "day": "Thu",
+     "name": "bank-closing",
+     "type": "bank",
+     "only_for": "Banks"
+    },
+    {
+     "date": "2027-04-04",
+     "day": "Sun",
+     "name": "harichand-thakur-jayanti",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-04-14",
+     "day": "Wed",
+     "name": "ambedkar-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-15",
+     "day": "Thu",
+     "name": "bengali-new-year",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-15",
+     "day": "Thu",
+     "name": "ram-navami",
+     "type": "public"
+    },
+    {
+     "date": "2027-04-19",
+     "day": "Mon",
+     "name": "mahavir-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-01",
+     "day": "Sat",
+     "name": "may-day",
+     "type": "public"
+    },
+    {
+     "date": "2027-05-09",
+     "day": "Sun",
+     "name": "rabindranath-tagore-jayanti",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-05-17",
+     "day": "Mon",
+     "name": "eid-ul-zuha",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-05-20",
+     "day": "Thu",
+     "name": "buddha-purnima",
+     "type": "public"
+    },
+    {
+     "date": "2027-06-16",
+     "day": "Wed",
+     "name": "muharram",
+     "type": "public",
+     "moon": true
+    },
+    {
+     "date": "2027-06-30",
+     "day": "Wed",
+     "name": "hul-diwas",
+     "type": "optional",
+     "only_for": "Santhal employees"
+    },
+    {
+     "date": "2027-07-05",
+     "day": "Mon",
+     "name": "rath-yatra",
+     "type": "state"
+    },
+    {
+     "date": "2027-07-06",
+     "day": "Tue",
+     "name": "syama-prasad-mookerjee-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-07-13",
+     "day": "Tue",
+     "name": "bhanu-bhakta-jayanti",
+     "type": "state",
+     "only_for": "Darjeeling and Kalimpong"
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "eid-e-milad",
+     "type": "weekend",
+     "moon": true
+    },
+    {
+     "date": "2027-08-15",
+     "day": "Sun",
+     "name": "independence-day",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-08-17",
+     "day": "Tue",
+     "name": "raksha-bandhan",
+     "type": "state"
+    },
+    {
+     "date": "2027-08-25",
+     "day": "Wed",
+     "name": "janmashtami",
+     "type": "public"
+    },
+    {
+     "date": "2027-09-17",
+     "day": "Fri",
+     "name": "vishwakarma-puja",
+     "type": "state"
+    },
+    {
+     "date": "2027-09-29",
+     "day": "Wed",
+     "name": "mahalaya",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-02",
+     "day": "Sat",
+     "name": "gandhi-jayanti",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-05",
+     "day": "Tue",
+     "name": "durga-shashthi",
+     "type": "state"
+    },
+    {
+     "date": "2027-10-06",
+     "day": "Wed",
+     "name": "durga-saptami",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-07",
+     "day": "Thu",
+     "name": "durga-ashtami",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-08",
+     "day": "Fri",
+     "name": "durga-navami",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-09",
+     "day": "Sat",
+     "name": "durga-navami",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-10",
+     "day": "Sun",
+     "name": "durga-dashami",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-10-11",
+     "day": "Mon",
+     "name": "durga-puja-extra",
+     "type": "state"
+    },
+    {
+     "date": "2027-10-15",
+     "day": "Fri",
+     "name": "lakshmi-puja",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-28",
+     "day": "Thu",
+     "name": "kali-puja",
+     "type": "public"
+    },
+    {
+     "date": "2027-10-29",
+     "day": "Fri",
+     "name": "kali-puja-extra",
+     "type": "state"
+    },
+    {
+     "date": "2027-10-31",
+     "day": "Sun",
+     "name": "bhai-dooj",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-11-04",
+     "day": "Thu",
+     "name": "chhath-puja",
+     "type": "public"
+    },
+    {
+     "date": "2027-11-05",
+     "day": "Fri",
+     "name": "chhath-puja-extra",
+     "type": "state"
+    },
+    {
+     "date": "2027-11-14",
+     "day": "Sun",
+     "name": "guru-nanak-jayanti",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-11-14",
+     "day": "Sun",
+     "name": "parshwanath-rath-yatra",
+     "type": "weekend"
+    },
+    {
+     "date": "2027-11-15",
+     "day": "Mon",
+     "name": "birsa-munda-jayanti",
+     "type": "state"
+    },
+    {
+     "date": "2027-12-25",
+     "day": "Sat",
+     "name": "christmas",
+     "type": "public"
+    }
+   ]
+  }
+ ]
+}

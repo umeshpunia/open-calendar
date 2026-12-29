@@ -1,0 +1,7 @@
+name: Idea or problem / सुझाव या दिक्कत
+description: Something about the website, the app or this project
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What would you like, or what went wrong? / क्या चाहिए, या क्या दिक्कत आई?" }
+    validations: { required: true }

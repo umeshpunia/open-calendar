@@ -1,0 +1,121 @@
+# Maharashtra, 2027
+state: IN-MH
+year: 2027
+order:
+  number: "Sarvasu-1126/C.R.146/Japuk (29)"
+  date: 2026-12-21
+  issued_by: General Administration Department, Government of Maharashtra
+  read_from: https://bombaychamber.com/wp-content/uploads/2026/12/Public-Holiday-2027.pdf
+  checked: copy
+  note: "Read in a copy of the order on the Bombay Chamber's site."
+holidays:
+  - date: 2027-01-26
+    day: Tue
+    name: republic-day
+    type: public
+  - date: 2027-02-19
+    day: Fri
+    name: shivaji-jayanti
+    type: public
+  - date: 2027-03-06
+    day: Sat
+    name: maha-shivratri
+    type: public
+  - date: 2027-03-10
+    day: Wed
+    name: eid-ul-fitr
+    type: public
+    moon: true
+  - date: 2027-03-22
+    day: Mon
+    name: holi-second-day
+    type: public
+  - date: 2027-03-26
+    day: Fri
+    name: good-friday
+    type: public
+  - date: 2027-04-01
+    day: Thu
+    name: bank-closing
+    type: bank
+    only_for: "Banks"
+  - date: 2027-04-07
+    day: Wed
+    name: gudi-padwa
+    type: public
+  - date: 2027-04-14
+    day: Wed
+    name: ambedkar-jayanti
+    type: public
+  - date: 2027-04-15
+    day: Thu
+    name: ram-navami
+    type: public
+  - date: 2027-04-19
+    day: Mon
+    name: mahavir-jayanti
+    type: public
+  - date: 2027-05-01
+    day: Sat
+    name: maharashtra-day
+    type: public
+  - date: 2027-05-17
+    day: Mon
+    name: eid-ul-zuha
+    type: public
+    moon: true
+  - date: 2027-05-20
+    day: Thu
+    name: buddha-purnima
+    type: public
+  - date: 2027-06-16
+    day: Wed
+    name: muharram
+    type: public
+    moon: true
+  - date: 2027-08-15
+    day: Sun
+    name: eid-e-milad
+    type: public
+    moon: true
+  - date: 2027-08-15
+    day: Sun
+    name: independence-day
+    type: public
+  - date: 2027-08-15
+    day: Sun
+    name: parsi-new-year
+    type: public
+  - date: 2027-09-04
+    day: Sat
+    name: ganesh-chaturthi
+    type: public
+  - date: 2027-10-02
+    day: Sat
+    name: gandhi-jayanti
+    type: public
+  - date: 2027-10-09
+    day: Sat
+    name: dussehra
+    type: public
+  - date: 2027-10-29
+    day: Fri
+    name: diwali
+    type: public
+  - date: 2027-10-30
+    day: Sat
+    name: diwali-balipratipada
+    type: public
+  - date: 2027-10-31
+    day: Sun
+    name: bhai-dooj
+    type: state
+    only_for: "State government offices and local bodies"
+  - date: 2027-11-14
+    day: Sun
+    name: guru-nanak-jayanti
+    type: public
+  - date: 2027-12-25
+    day: Sat
+    name: christmas
+    type: public

@@ -1,0 +1,117 @@
+# Tamil Nadu, 2027
+state: IN-TN
+year: 2027
+order:
+  number: "G.O. (Ms.) No. 613"
+  date: 2026-10-06
+  issued_by: Public (Miscellaneous) Department, Government of Tamil Nadu
+  official_url: https://cms.tn.gov.in/cms_migrated/document/GO/public_e_613_2026.pdf
+  read_from: https://hrtailor.com/tamil-nadu-holiday-list-2027/
+  checked: news
+  note: "The order could not be opened. Websites disagree about Milad-un-Nabi (15 August, 25 August or 15 September), so please check that one first."
+holidays:
+  - date: 2027-01-01
+    day: Fri
+    name: new-year
+    type: public
+  - date: 2027-01-15
+    day: Fri
+    name: pongal
+    type: public
+  - date: 2027-01-16
+    day: Sat
+    name: thiruvalluvar-day
+    type: public
+  - date: 2027-01-17
+    day: Sun
+    name: uzhavar-thirunal
+    type: public
+  - date: 2027-01-22
+    day: Fri
+    name: thai-poosam
+    type: public
+  - date: 2027-01-26
+    day: Tue
+    name: republic-day
+    type: public
+  - date: 2027-03-10
+    day: Wed
+    name: eid-ul-fitr
+    type: public
+    moon: true
+  - date: 2027-03-26
+    day: Fri
+    name: good-friday
+    type: public
+  - date: 2027-04-01
+    day: Thu
+    name: bank-closing
+    type: bank
+    only_for: "Commercial and cooperative banks"
+  - date: 2027-04-07
+    day: Wed
+    name: telugu-new-year
+    type: public
+  - date: 2027-04-14
+    day: Wed
+    name: ambedkar-jayanti
+    type: public
+  - date: 2027-04-14
+    day: Wed
+    name: tamil-new-year
+    type: public
+  - date: 2027-04-19
+    day: Mon
+    name: mahavir-jayanti
+    type: public
+  - date: 2027-05-01
+    day: Sat
+    name: may-day
+    type: public
+  - date: 2027-05-17
+    day: Mon
+    name: eid-ul-zuha
+    type: public
+    moon: true
+  - date: 2027-06-15
+    day: Tue
+    name: muharram
+    type: public
+    moon: true
+  - date: 2027-08-15
+    day: Sun
+    name: eid-e-milad
+    type: public
+    moon: true
+  - date: 2027-08-15
+    day: Sun
+    name: independence-day
+    type: public
+  - date: 2027-08-25
+    day: Wed
+    name: janmashtami
+    type: public
+  - date: 2027-09-04
+    day: Sat
+    name: ganesh-chaturthi
+    type: public
+  - date: 2027-10-02
+    day: Sat
+    name: gandhi-jayanti
+    type: public
+  - date: 2027-10-08
+    day: Fri
+    name: ayudha-puja
+    type: public
+  - date: 2027-10-09
+    day: Sat
+    name: dussehra
+    type: public
+  - date: 2027-10-28
+    day: Thu
+    name: diwali
+    type: public
+  - date: 2027-12-25
+    day: Sat
+    name: christmas
+    type: public

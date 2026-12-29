@@ -1,0 +1,39 @@
+/* Like a wall calendar: black dates, holidays in red. */
+:root {
+  --paper: #fdfaf3; --card: #ffffff; --ink: #23201b; --soft: #6b6459; --line: #e4dccb;
+  --red: #c4231c; --redsoft: #fbe9e6; --link: #8a1c14;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #171512; --card: #211e1a; --ink: #f2ece0; --soft: #b0a797; --line: #3a352d; --red: #ff7a6e; --redsoft: #3a201d; --link: #ffa399; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 system-ui, "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", sans-serif; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 18px 48px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
+header .name { font-weight: 700; color: var(--ink); text-decoration: none; }
+a { color: var(--link); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; border-radius: 4px; }
+h1 { font-size: clamp(1.7rem, 6vw, 2.6rem); line-height: 1.2; margin: 18px 0 8px; text-wrap: balance; }
+h2 { font-size: 1.25rem; margin: 36px 0 10px; }
+.lead { color: var(--soft); font-size: 1.1rem; margin: 0 0 20px; }
+.states { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; padding: 0; list-style: none; }
+.states a { display: block; height: 100%; background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--red); border-radius: 6px; padding: 12px 14px; text-decoration: none; color: var(--ink); }
+.states a:hover { border-color: var(--red); }
+.states b { display: block; font-size: 1.12rem; }
+.states span { color: var(--soft); font-size: .92rem; }
+.missing { color: var(--soft); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin: 14px 0 4px; }
+.button { background: var(--red); color: var(--paper); padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 600; }
+.small { color: var(--soft); font-size: .92rem; margin: 4px 0; }
+.next { background: var(--redsoft); border-radius: 6px; padding: 12px 14px; margin: 18px 0; }
+.month { margin: 26px 0 0; padding-bottom: 4px; border-bottom: 2px solid var(--ink); font-size: 1.05rem; }
+.days { list-style: none; margin: 0; padding: 0; }
+.days li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.num { font-size: 2rem; line-height: 1.1; font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
+.public .num, .weekend .num, .state .num { color: var(--red); }
+.what b { display: block; overflow-wrap: anywhere; }
+.what span { color: var(--soft); font-size: .92rem; }
+.past { opacity: .55; }
+.source { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 4px 16px 12px; margin-top: 36px; overflow-wrap: anywhere; }
+footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
