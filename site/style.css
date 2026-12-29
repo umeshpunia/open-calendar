@@ -36,7 +36,7 @@ h1, h2, .name, .date, .day, .m { font-family: Khand, system-ui, "Noto Sans Devan
 header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 10px; padding-bottom: 10px; }
 header a { display: inline-flex; align-items: center; min-height: 44px; }
 .name { font-size: 1.7rem; text-decoration: none; }
-.roofs { display: block; overflow: visible; width: 100%; height: clamp(84px, 15vw, 180px); }
+.roofs { display: block; overflow: visible; width: 100%; height: max(84px, 15.9vw); }
 .far { fill: var(--far); }
 .near { fill: var(--ground); }
 .lamp { fill: var(--lamp); }
