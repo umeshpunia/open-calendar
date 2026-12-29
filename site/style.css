@@ -1,39 +1,122 @@
-/* Like a wall calendar: black dates, holidays in red. */
+/* The year under the moon: sky above, rooftops, and the ground below.
+   Khand is by the Indian Type Foundry, see fonts/OFL.txt. It is served from this site, never from another one. */
+@font-face { font-family: Khand; src: url(fonts/khand-devanagari.woff2) format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0900-097F, U+200C-200D, U+25CC; }
+@font-face { font-family: Khand; src: url(fonts/khand-latin.woff2) format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0000-00FF, U+2013-2014, U+2018-201D; }
 :root {
-  --paper: #fdfaf3; --card: #ffffff; --ink: #23201b; --soft: #6b6459; --line: #e4dccb;
-  --red: #c4231c; --redsoft: #fbe9e6; --link: #8a1c14;
+  --top: #8fc3ea; --low: #f7dfe6; --ink: #14224f; --soft: #2f3f70; --line: #14224f40;
+  --lit: #ffffff; --dark: #6fa6d2; --ring: #b80f52; --button: #b80f52; --on-button: #ffffff;
+  --far: #2f4a86; --ground: #1d3167; --lamp: #ffd98a; --on-ground: #eef1ff; --field: #ffffff;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #171512; --card: #211e1a; --ink: #f2ece0; --soft: #b0a797; --line: #3a352d; --red: #ff7a6e; --redsoft: #3a201d; --link: #ffa399; }
+  :root {
+    --top: #0b1a42; --low: #45306d; --ink: #eef1ff; --soft: #c6cff2; --line: #ffffff38;
+    --lit: #fff6dc; --dark: #2b3f7a; --ring: #ff9dbd; --button: #ff9dbd; --on-button: #2a0716;
+    --far: #0c1a40; --ground: #070f29; --field: #14265a;
+  }
 }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 system-ui, "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", sans-serif; }
-.wrap { max-width: 860px; margin: 0 auto; padding: 0 18px 48px; }
-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; }
-header .name { font-weight: 700; color: var(--ink); text-decoration: none; }
-a { color: var(--link); }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; border-radius: 4px; }
-h1 { font-size: clamp(1.7rem, 6vw, 2.6rem); line-height: 1.2; margin: 18px 0 8px; text-wrap: balance; }
-h2 { font-size: 1.25rem; margin: 36px 0 10px; }
-.lead { color: var(--soft); font-size: 1.1rem; margin: 0 0 20px; }
-.states { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; padding: 0; list-style: none; }
-.states a { display: block; height: 100%; background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--red); border-radius: 6px; padding: 12px 14px; text-decoration: none; color: var(--ink); }
-.states a:hover { border-color: var(--red); }
-.states b { display: block; font-size: 1.12rem; }
-.states span { color: var(--soft); font-size: .92rem; }
-.missing { color: var(--soft); }
-.actions { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin: 14px 0 4px; }
-.button { background: var(--red); color: var(--paper); padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 600; }
-.small { color: var(--soft); font-size: .92rem; margin: 4px 0; }
-.next { background: var(--redsoft); border-radius: 6px; padding: 12px 14px; margin: 18px 0; }
-.month { margin: 26px 0 0; padding-bottom: 4px; border-bottom: 2px solid var(--ink); font-size: 1.05rem; }
-.days { list-style: none; margin: 0; padding: 0; }
-.days li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
-.num { font-size: 2rem; line-height: 1.1; font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
-.public .num, .weekend .num, .state .num { color: var(--red); }
-.what b { display: block; overflow-wrap: anywhere; }
-.what span { color: var(--soft); font-size: .92rem; }
-.past { opacity: .55; }
-.source { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 4px 16px 12px; margin-top: 36px; overflow-wrap: anywhere; }
-footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.55 system-ui, "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", sans-serif; }
+[hidden] { display: none !important; }
+h1, h2, p, ul, ol, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.ground :focus-visible { outline-color: var(--on-ground); }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(18px, 4vw); padding-right: max(18px, 4vw); }
+.sprite { position: absolute; }
+.read { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.lit { fill: var(--lit); }
+.dark { fill: var(--dark); }
+.marks { fill: #14224f; opacity: .09; }
+h1, h2, .name, .date, .day, .m { font-family: Khand, system-ui, "Noto Sans Devanagari", "Nirmala UI", sans-serif; font-weight: 600; line-height: 1.12; }
+
+.sky { background: linear-gradient(var(--top), var(--low)); overflow: hidden; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 10px; padding-bottom: 10px; }
+header a { display: inline-flex; align-items: center; min-height: 44px; }
+.name { font-size: 1.7rem; text-decoration: none; }
+.roofs { display: block; overflow: visible; width: 100%; height: clamp(84px, 15vw, 180px); }
+.far { fill: var(--far); }
+.near { fill: var(--ground); }
+.lamp { fill: var(--lamp); }
+
+/* front page */
+.front h1 { font-size: clamp(1.25rem, 3.4vw, 1.8rem); margin-bottom: 12px; text-wrap: balance; }
+.pick { margin-bottom: 18px; }
+.pick p { font-weight: 600; }
+.pick select { width: 100%; min-height: 50px; margin-top: 4px; padding: 6px 12px; border: 2px solid var(--ink); border-radius: 0; background: var(--field); color: var(--ink); font-family: inherit; font-size: 1.1rem; font-weight: 600; }
+.pick.ready .tabs { display: none; }
+.tabs { display: flex; flex-wrap: wrap; gap: 2px 24px; }
+.tabs a, .tabs button { display: flex; align-items: center; min-height: 44px; padding: 0; border: 0; border-bottom: 4px solid transparent; background: none; color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+.tabs button[aria-pressed="true"] { border-color: var(--ring); }
+.where, .when { font-size: 1.15rem; font-weight: 600; }
+.date { font-size: clamp(3.9rem, 19vw, 8.4rem); line-height: .98; }
+.next h2 { font-size: clamp(2rem, 8.4vw, 3.7rem); color: var(--ring); }
+.next h2 span { display: block; }
+.next h2.many { font-size: clamp(1.7rem, 7vw, 2.7rem); }
+.may { max-width: 34rem; font-weight: 600; }
+.warn { max-width: 44rem; margin: 12px 0; padding: 10px 14px; border: 2px solid var(--ink); font-weight: 600; }
+.next .warn { max-width: 34rem; font-size: 1rem; }
+.fine { max-width: 44rem; margin: 10px 0; }
+.all { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+figure { display: flex; align-items: center; justify-content: flex-end; gap: 16px; margin: 14px 0 -8px; }
+figure svg { flex: none; width: 38vw; max-width: 230px; }
+figcaption { order: -1; font-size: .92rem; color: var(--soft); max-width: 17em; }
+
+/* a state's year */
+.back { display: inline-flex; align-items: center; min-height: 44px; }
+.big { font-size: clamp(2.3rem, 10vw, 4.9rem); text-wrap: balance; }
+.soon { font-size: 1.15rem; margin: 14px 0; }
+.button { display: inline-flex; align-items: center; min-height: 50px; margin: 6px 0; padding: 8px 20px; background: var(--button); color: var(--on-button); font-weight: 700; text-decoration: none; }
+.small { font-size: .94rem; line-height: 1.45; color: var(--soft); max-width: 44rem; }
+.yearhead { font-size: 1.8rem; margin: 26px 0 6px; }
+.year { margin-bottom: 10px; }
+.year li { display: grid; grid-template-columns: 5.6rem 1fr; align-items: center; border-top: 1px solid var(--line); padding: 5px 0; }
+.year .m { font-size: 1.3rem; }
+.year .d { display: flex; flex-wrap: wrap; gap: 6px; min-height: 44px; }
+.year i { display: none; }
+.year a { position: relative; display: flex; align-items: center; justify-content: center; gap: 5px; min-width: 62px; min-height: 44px; padding: 0 8px; border: 2px solid var(--ring); border-radius: 24px; text-decoration: none; }
+.year a svg { width: 21px; }
+.year b { font-family: Khand, sans-serif; font-weight: 600; font-size: 1.35rem; line-height: 1; padding-top: .12em; }
+.sky h2:not([class]) { font-size: 2rem; }
+.wrap > h2:not([class]) { margin-top: 26px; }
+.days { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 40px; }
+.days li { display: grid; grid-template-columns: 50px 1fr; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); }
+.days svg { width: 50px; }
+.day { font-size: 1.5rem; }
+.what { font-weight: 700; font-size: 1.08rem; line-height: 1.35; overflow-wrap: anywhere; }
+.past svg { opacity: .5; }
+.past .day, .past .what { color: var(--soft); font-weight: 400; }
+.days li:target { box-shadow: 0 0 0 3px var(--ring); }
+
+/* ground */
+.ground { background: var(--ground); color: var(--on-ground); padding: 8px 0 40px; }
+.ground h2 { font-size: 1.8rem; margin: 22px 0 6px; }
+.ground .small { display: block; color: inherit; opacity: .85; }
+.missing { margin-top: 10px; }
+.optional { columns: 2 300px; column-gap: 40px; margin-top: 12px; }
+.optional li { display: flex; gap: 14px; padding: 5px 0; break-inside: avoid; }
+.optional b { flex: 0 0 7.4rem; }
+.source { overflow-wrap: anywhere; }
+.source li a, footer a { display: inline-flex; align-items: center; min-height: 40px; }
+footer { margin-top: 26px; padding-top: 16px; border-top: 1px solid #ffffff40; }
+
+@media (min-width: 800px) {
+  .pick.ready .tabs { display: flex; }
+  .pick select { display: none; }
+  .front { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 40px; }
+  .front h1, .pick { grid-column: 1 / -1; }
+  .pick p { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  figure { flex-direction: column; justify-content: center; margin: 0; gap: 12px; }
+  figure svg { width: 100%; max-width: 370px; }
+  figcaption { order: 0; text-align: center; }
+  .year li { grid-template-columns: 7rem 1fr; border: 0; padding: 0; }
+  .year .m { font-size: 1.15rem; }
+  .year .d { display: grid; grid-template-columns: repeat(31, minmax(0, 1fr)); gap: 0; min-height: 0; align-items: start; }
+  .year i { display: block; padding: 5px 4px 0; }
+  .year i svg, .year a svg { display: block; width: 100%; }
+  .year a { display: block; min-width: 0; min-height: 0; padding: 5px 4px 0; border: 0; border-radius: 0; text-align: center; }
+  .year a svg { border-radius: 50%; box-shadow: 0 0 0 3px var(--ring); }
+  .year a b { font-size: 1.1rem; }
+}

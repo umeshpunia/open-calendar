@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { check, weekday } from './check.mjs';
 import { build, fold, ics } from './build.mjs';
 import { appData, load } from './load.mjs';
+import { moonAngle, moonOn } from '../site/moon.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const good = () => ({
@@ -68,10 +69,39 @@ test('the real data builds, and every link inside the site works', () => {
     const html = fs.readFileSync(path.join(out, p), 'utf8');
     assert.ok(!/undefined|\{\w+\}<|\[object/.test(html.replace(/<script>[\s\S]*?<\/script>/g, '')), p);
     for (const [, href] of html.matchAll(/href="([^"]+)"/g)) {
+      if (href.startsWith('data:')) continue;
+      if (href.startsWith('#')) { assert.ok(html.includes(` id="${href.slice(1)}"`), `${p} -> ${href}`); continue; }
       if (!href.startsWith('https:')) assert.ok(fs.existsSync(path.join(out, path.dirname(p), href)), `${p} -> ${href}`);
     }
   }
+  // Nothing may load from another site: no fonts, scripts, pictures or counters.
+  for (const p of [...pages, 'style.css']) {
+    const s = fs.readFileSync(path.join(out, p), 'utf8');
+    assert.ok(!/<(script|img|iframe)[^>]*\ssrc=|@import|url\(["']?(https?:|\/\/)|<link[^>]+stylesheet[^>]+href="https?:/.test(s), p);
+  }
+  // A list that was not read in the order says so on its own page and beside the date on the front page.
+  const front = fs.readFileSync(path.join(out, 'en/index.html'), 'utf8');
+  const states = JSON.parse(front.match(/var states = (.+);\n/)[1]);
+  for (const x of load(root).lists) {
+    const list = states.find((s) => s.code === x.code).lists.find((y) => y.year === x.year);
+    assert.equal(Boolean(list.warn), x.body.order.checked !== 'official', x.code);
+    const page = fs.readFileSync(path.join(out, 'en', list.page), 'utf8');
+    assert.equal(page.includes('class="warn"'), Boolean(list.warn), x.code);
+    // Every ring in the year view has a number and a name in words.
+    const rings = [...page.matchAll(/<a href="#d(\d\d-\d\d)">.*?<b>(\d+)<\/b><span class="read"> [^<]+<\/span><\/a>/g)];
+    assert.deepEqual(rings.map((r) => `${x.year}-${r[1]}`), list.days.map((d) => d[0]), x.code);
+  }
   fs.rmSync(out, { recursive: true });
+});
+test('the drawn moon matches the 2027 new and full moons', () => {
+  // US Naval Observatory, Universal Time: https://aa.usno.navy.mil/calculated/moon/phases?year=2027
+  const news = ['01-07T20:24', '02-06T15:56', '03-08T09:29', '04-06T23:51', '05-06T10:58', '06-04T19:40', '07-04T03:02', '08-02T10:05', '08-31T17:41', '09-30T02:36', '10-29T13:36', '11-28T03:24', '12-27T20:12'];
+  const fulls = ['01-22T12:17', '02-20T23:23', '03-22T10:44', '04-20T22:27', '05-20T10:59', '06-19T00:44', '07-18T15:45', '08-17T07:29', '09-15T23:03', '10-15T13:47', '11-14T03:26', '12-13T16:09'];
+  const off = (t, want) => Math.abs(((moonAngle(Date.parse(`2027-${t}Z`)) - want + 540) % 360) - 180);
+  for (const t of news) assert.ok(off(t, 0) < 0.5, `new ${t}: ${off(t, 0)}`);
+  for (const t of fulls) assert.ok(off(t, 180) < 0.5, `full ${t}: ${off(t, 180)}`);
+  assert.equal(moonOn('2027-10-29'), 0);
+  assert.equal(moonOn('2027-03-22'), 15);
 });
 test('the app has the newest data', () => {
   assert.equal(fs.readFileSync(path.join(root, 'app/assets/data.json'), 'utf8'), appData(load(root)), 'run "npm run build" and commit app/assets/data.json');

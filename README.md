@@ -74,4 +74,4 @@ This is not a government site. Dates can change, sometimes at short notice, so c
 
 ## Licence
 
-[MIT](LICENSE), for the code and for the lists.
+[MIT](LICENSE), for the code and for the lists. The Khand font in `site/fonts` is by the Indian Type Foundry, under the [SIL Open Font License](site/fonts/OFL.txt).
