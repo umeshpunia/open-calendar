@@ -4,6 +4,15 @@ You need a GitHub account. For lists and languages you don't need to install any
 
 One rule matters more than all others: **every date needs a link to where you read it.** We don't accept dates from memory, from an AI answer or from a calendar app.
 
+## Take a task
+
+1. Pick an [open issue](../../issues). `good first issue` marks the easy ones.
+2. Write a comment that you want it, and wait until it is assigned to you. Work that nobody asked for may not be merged.
+3. One task per person at a time. When your pull request is merged, take the next one.
+4. If there is no pull request after 7 days, the task is free again. You can ask for more time.
+
+One person reviews everything here, usually in a few days. If a week passes without an answer, a friendly reminder is fine.
+
 ## How a change gets in
 
 `main` holds only finished work. Everything else happens on a branch.
@@ -56,6 +65,16 @@ Change it in the state's file and put the link to the order in your pull request
 
 ## Code
 
+Press **Fork** on GitHub, then get your copy. You need [Node.js](https://nodejs.org) 20 or newer. There are no keys or secrets to set up.
+
+```
+git clone https://github.com/YOUR-NAME/open-calendar
+cd open-calendar
+git switch -c my-change
+```
+
+Then build and test:
+
 ```
 npm install
 npm run build    # website, data and the app's data file
@@ -74,6 +93,8 @@ You may use them for code. Read and test the result yourself before you send it.
 
 ## हिंदी में
 
+पहले किसी [issue](../../issues) पर लिखें कि आप वह काम करना चाहते हैं, और उसके मिलने का इंतज़ार करें। एक समय में एक ही काम लें।
+
 1. अपने राज्य का 2027 का छुट्टी वाला सरकारी आदेश ढूँढें।
 2. [`data/2027/IN-MH.yaml`](data/2027/IN-MH.yaml) की नकल करके अपने राज्य की फ़ाइल बनाएँ। राज्य का कोड [`data/states.yaml`](data/states.yaml) में है।
 3. हर तारीख आदेश से देखकर लिखें, और `read_from` में उसी पेज का लिंक दें।
@@ -84,4 +105,4 @@ You may use them for code. Read and test the result yourself before you send it.
 
 ## Be kind
 
-People of every state, faith and language are welcome here. Festivals have different dates and names in different places, and the state's order decides what goes in its list. Insults, mockery of a faith and personal attacks get a comment removed, and a repeat gets the person blocked.
+People of every state, faith and language are welcome here. The [code of conduct](CODE_OF_CONDUCT.md) says what that means.
