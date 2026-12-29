@@ -1,0 +1,26 @@
+# Words in the lists that are not festival names: who gets a day ("only_for"),
+# who issued the order ("issued_by"), and an order number that is not known yet.
+# Left: the English text, exactly as it stands in the list. Right: other languages.
+
+# only_for
+"Banks and treasuries": { hi: "बैंक और कोषागार" }
+"Christian employees": { hi: "ईसाई कर्मचारी" }
+"Commercial and cooperative banks": { hi: "व्यावसायिक और सहकारी बैंक" }
+"Darjeeling and Kalimpong": { hi: "दार्जिलिंग और कालिम्पोंग" }
+"Followers of Guru Ravidas, in offices that work on Saturdays": { hi: "गुरु रविदास के अनुयायी, उन दफ़्तरों में जो शनिवार को खुलते हैं" }
+"North Bengal districts, offices that work on Saturdays": { hi: "उत्तर बंगाल के ज़िले, जो दफ़्तर शनिवार को खुलते हैं" }
+"Offices that work on Saturdays": { hi: "जो दफ़्तर शनिवार को खुलते हैं" }
+"Santhal employees": { hi: "संथाल कर्मचारी" }
+"Sikh employees": { hi: "सिख कर्मचारी" }
+"State government offices and local bodies": { hi: "राज्य सरकार के दफ़्तर और स्थानीय निकाय" }
+
+# issued_by
+"Department of Personnel and Training": { hi: "कार्मिक और प्रशिक्षण विभाग" }
+"Finance Department, Government of West Bengal": { hi: "वित्त विभाग, पश्चिम बंगाल सरकार" }
+"General Administration Department, Government of Maharashtra": { hi: "सामान्य प्रशासन विभाग, महाराष्ट्र सरकार" }
+"General Administration Department, Government of Uttar Pradesh": { hi: "सामान्य प्रशासन विभाग, उत्तर प्रदेश सरकार" }
+"Human Resources Department, Government of Haryana": { hi: "मानव संसाधन विभाग, हरियाणा सरकार" }
+"Public (Miscellaneous) Department, Government of Tamil Nadu": { hi: "लोक (विविध) विभाग, तमिलनाडु सरकार" }
+
+# number
+"not found yet": { hi: "अभी नहीं मिला" }

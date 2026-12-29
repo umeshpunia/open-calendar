@@ -26,13 +26,15 @@ export function load(root) {
       lists.push({ file, year, code, body: read(path.join(root, file)) });
     }
   }
-  return { states: read(path.join(data, 'states.yaml')), names, lists };
+  const languages = fs.readdirSync(path.join(root, 'site/text')).filter((f) => f.endsWith('.yaml')).map((f) => f.slice(0, -5)).sort();
+  return { states: read(path.join(data, 'states.yaml')), words: read(path.join(data, 'words.yaml')) ?? {}, names, lists, languages };
 }
 
 // Everything the app needs, in one file, so that it works without internet.
-export function appData({ states, names, lists }) {
+export function appData({ states, words, names, lists }) {
   return JSON.stringify({
     names,
+    words,
     lists: lists.map(({ code, year, body }) => ({ code, year: +year, state: states[code], order: body.order, holidays: body.holidays })),
   }, null, 1) + '\n';
 }

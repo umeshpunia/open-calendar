@@ -26,6 +26,7 @@ holidays:
     day: Sat
     name: netaji-jayanti
     type: public
+    only_for: "Offices that work on Saturdays"
   - date: 2027-01-24
     day: Sun
     name: shab-e-barat
@@ -47,16 +48,17 @@ holidays:
     day: Sat
     name: bir-chilarai-jayanti
     type: state
-    only_for: "North Bengal districts"
+    only_for: "North Bengal districts, offices that work on Saturdays"
   - date: 2027-02-20
     day: Sat
     name: guru-ravidas-jayanti
     type: optional
-    only_for: "Followers of Guru Ravidas"
+    only_for: "Followers of Guru Ravidas, in offices that work on Saturdays"
   - date: 2027-03-06
     day: Sat
     name: maha-shivratri
     type: state
+    only_for: "Offices that work on Saturdays"
   - date: 2027-03-10
     day: Wed
     name: eid-ul-fitr
@@ -83,7 +85,6 @@ holidays:
     day: Thu
     name: bank-closing
     type: bank
-    only_for: "Banks"
   - date: 2027-04-04
     day: Sun
     name: harichand-thakur-jayanti
@@ -108,6 +109,7 @@ holidays:
     day: Sat
     name: may-day
     type: public
+    only_for: "Offices that work on Saturdays"
   - date: 2027-05-09
     day: Sun
     name: rabindranath-tagore-jayanti
@@ -173,6 +175,7 @@ holidays:
     day: Sat
     name: gandhi-jayanti
     type: public
+    only_for: "Offices that work on Saturdays"
   - date: 2027-10-05
     day: Tue
     name: durga-shashthi
@@ -193,6 +196,7 @@ holidays:
     day: Sat
     name: durga-navami
     type: public
+    only_for: "Offices that work on Saturdays"
   - date: 2027-10-10
     day: Sun
     name: durga-dashami
@@ -241,3 +245,4 @@ holidays:
     day: Sat
     name: christmas
     type: public
+    only_for: "Offices that work on Saturdays"

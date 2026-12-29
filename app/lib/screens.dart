@@ -74,7 +74,12 @@ class HolidaysScreen extends StatelessWidget {
             child: Text(s.month(month), style: text.titleMedium),
           ));
         }
-        out.add(HolidayTile(holiday: h, name: data.nameOf(h.id, s.lang), strings: s));
+        out.add(HolidayTile(
+          holiday: h,
+          name: data.nameOf(h.id, s.lang),
+          onlyFor: h.onlyFor == null ? null : data.wordOf(h.onlyFor!, s.lang),
+          strings: s,
+        ));
       }
       return out;
     }
@@ -113,10 +118,11 @@ class HolidaysScreen extends StatelessWidget {
 
 /// One day: the date in red like on a wall calendar, and its name.
 class HolidayTile extends StatelessWidget {
-  const HolidayTile({super.key, required this.holiday, required this.name, required this.strings});
+  const HolidayTile({super.key, required this.holiday, required this.name, required this.strings, this.onlyFor});
 
   final Holiday holiday;
   final String name;
+  final String? onlyFor;
   final Strings strings;
 
   @override
@@ -125,8 +131,8 @@ class HolidayTile extends StatelessWidget {
     final colors = Theme.of(context).colorScheme;
     final about = [
       strings.weekday(h.date.weekday),
-      ?strings.type(h.type),
-      if (h.onlyFor != null) strings.onlyFor(h.onlyFor!),
+      if (h.type != 'bank' || onlyFor == null) ?strings.type(h.type),
+      if (onlyFor != null) strings.onlyFor(onlyFor!),
       if (h.moon) strings.moon,
     ].join(' · ');
     return ListTile(

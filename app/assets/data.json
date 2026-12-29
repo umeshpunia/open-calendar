@@ -237,6 +237,59 @@
    "vivekananda-jayanti": "स्वामी विवेकानंद जयंती"
   }
  },
+ "words": {
+  "Banks and treasuries": {
+   "hi": "बैंक और कोषागार"
+  },
+  "Christian employees": {
+   "hi": "ईसाई कर्मचारी"
+  },
+  "Commercial and cooperative banks": {
+   "hi": "व्यावसायिक और सहकारी बैंक"
+  },
+  "Darjeeling and Kalimpong": {
+   "hi": "दार्जिलिंग और कालिम्पोंग"
+  },
+  "Followers of Guru Ravidas, in offices that work on Saturdays": {
+   "hi": "गुरु रविदास के अनुयायी, उन दफ़्तरों में जो शनिवार को खुलते हैं"
+  },
+  "North Bengal districts, offices that work on Saturdays": {
+   "hi": "उत्तर बंगाल के ज़िले, जो दफ़्तर शनिवार को खुलते हैं"
+  },
+  "Offices that work on Saturdays": {
+   "hi": "जो दफ़्तर शनिवार को खुलते हैं"
+  },
+  "Santhal employees": {
+   "hi": "संथाल कर्मचारी"
+  },
+  "Sikh employees": {
+   "hi": "सिख कर्मचारी"
+  },
+  "State government offices and local bodies": {
+   "hi": "राज्य सरकार के दफ़्तर और स्थानीय निकाय"
+  },
+  "Department of Personnel and Training": {
+   "hi": "कार्मिक और प्रशिक्षण विभाग"
+  },
+  "Finance Department, Government of West Bengal": {
+   "hi": "वित्त विभाग, पश्चिम बंगाल सरकार"
+  },
+  "General Administration Department, Government of Maharashtra": {
+   "hi": "सामान्य प्रशासन विभाग, महाराष्ट्र सरकार"
+  },
+  "General Administration Department, Government of Uttar Pradesh": {
+   "hi": "सामान्य प्रशासन विभाग, उत्तर प्रदेश सरकार"
+  },
+  "Human Resources Department, Government of Haryana": {
+   "hi": "मानव संसाधन विभाग, हरियाणा सरकार"
+  },
+  "Public (Miscellaneous) Department, Government of Tamil Nadu": {
+   "hi": "लोक (विविध) विभाग, तमिलनाडु सरकार"
+  },
+  "not found yet": {
+   "hi": "अभी नहीं मिला"
+  }
+ },
  "lists": [
   {
    "code": "IN",
@@ -669,8 +722,7 @@
      "date": "2027-04-01",
      "day": "Thu",
      "name": "bank-closing",
-     "type": "bank",
-     "only_for": "Banks"
+     "type": "bank"
     },
     {
      "date": "2027-04-14",
@@ -938,8 +990,7 @@
      "date": "2027-04-01",
      "day": "Thu",
      "name": "bank-closing",
-     "type": "bank",
-     "only_for": "Banks"
+     "type": "bank"
     },
     {
      "date": "2027-04-07",
@@ -1671,7 +1722,8 @@
      "date": "2027-01-23",
      "day": "Sat",
      "name": "netaji-jayanti",
-     "type": "public"
+     "type": "public",
+     "only_for": "Offices that work on Saturdays"
     },
     {
      "date": "2027-01-24",
@@ -1703,20 +1755,21 @@
      "day": "Sat",
      "name": "bir-chilarai-jayanti",
      "type": "state",
-     "only_for": "North Bengal districts"
+     "only_for": "North Bengal districts, offices that work on Saturdays"
     },
     {
      "date": "2027-02-20",
      "day": "Sat",
      "name": "guru-ravidas-jayanti",
      "type": "optional",
-     "only_for": "Followers of Guru Ravidas"
+     "only_for": "Followers of Guru Ravidas, in offices that work on Saturdays"
     },
     {
      "date": "2027-03-06",
      "day": "Sat",
      "name": "maha-shivratri",
-     "type": "state"
+     "type": "state",
+     "only_for": "Offices that work on Saturdays"
     },
     {
      "date": "2027-03-10",
@@ -1754,8 +1807,7 @@
      "date": "2027-04-01",
      "day": "Thu",
      "name": "bank-closing",
-     "type": "bank",
-     "only_for": "Banks"
+     "type": "bank"
     },
     {
      "date": "2027-04-04",
@@ -1791,7 +1843,8 @@
      "date": "2027-05-01",
      "day": "Sat",
      "name": "may-day",
-     "type": "public"
+     "type": "public",
+     "only_for": "Offices that work on Saturdays"
     },
     {
      "date": "2027-05-09",
@@ -1886,7 +1939,8 @@
      "date": "2027-10-02",
      "day": "Sat",
      "name": "gandhi-jayanti",
-     "type": "public"
+     "type": "public",
+     "only_for": "Offices that work on Saturdays"
     },
     {
      "date": "2027-10-05",
@@ -1916,7 +1970,8 @@
      "date": "2027-10-09",
      "day": "Sat",
      "name": "durga-navami",
-     "type": "public"
+     "type": "public",
+     "only_for": "Offices that work on Saturdays"
     },
     {
      "date": "2027-10-10",
@@ -1988,7 +2043,8 @@
      "date": "2027-12-25",
      "day": "Sat",
      "name": "christmas",
-     "type": "public"
+     "type": "public",
+     "only_for": "Offices that work on Saturdays"
     }
    ]
   }

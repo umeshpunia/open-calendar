@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { check, weekday } from './check.mjs';
-import { build, fold, ics } from './build.mjs';
+import { build, esc, fold, ics } from './build.mjs';
 import { appData, load } from './load.mjs';
 import { moonAngle, moonOn } from '../site/moon.mjs';
 
@@ -49,6 +49,22 @@ test('mistakes are named', () => {
   assert.match(broken((b, d) => { d.names.en.extra = 'Extra'; }), /not used/);
   assert.match(broken((b, d) => { d.lists[0].body = null; }), /empty/);
 });
+test('a text missing in a language of the website is an error', () => {
+  const site = (change) => broken((b, d) => {
+    d.languages = ['en', 'hi'];
+    d.states['IN-HR'].hi = 'हरियाणा';
+    d.names.hi['republic-day'] = 'गणतंत्र दिवस';
+    d.words = { 'HR Department': { hi: 'मानव संसाधन विभाग' } };
+    change(b, d);
+  });
+  assert.equal(site(() => {}), '');
+  assert.match(site((b) => { b.holidays[0].only_for = 'Banks'; }), /"Banks" has no "hi" text in data\/words\.yaml/);
+  assert.match(site((b) => { b.order.number = 'not found yet'; }), /order number "not found yet" has no "hi"/);
+  assert.match(site((b, d) => { d.words = {}; }), /issued by "HR Department" has no "hi"/);
+  assert.match(site((b, d) => { delete d.names.hi.holi; }), /hi\.yaml: "holi" is missing/);
+  assert.match(site((b, d) => { delete d.states['IN-HR'].hi; }), /IN-HR has no "hi" name/);
+  assert.match(site((b, d) => { d.words.Extra = { hi: 'x' }; }), /"Extra" is not used/);
+});
 test('calendar lines stay under 75 bytes and keep every letter', () => {
   const line = `SUMMARY:${'भगत सिंह, राजगुरु और सुखदेव शहीदी दिवस '.repeat(4)}`;
   const f = fold(line);
@@ -72,6 +88,17 @@ test('the real data builds, and every link inside the site works', () => {
       if (href.startsWith('data:')) continue;
       if (href.startsWith('#')) { assert.ok(html.includes(` id="${href.slice(1)}"`), `${p} -> ${href}`); continue; }
       if (!href.startsWith('https:')) assert.ok(fs.existsSync(path.join(out, path.dirname(p), href)), `${p} -> ${href}`);
+    }
+  }
+  // No English is left in the Hindi pages, apart from order numbers and a few names.
+  for (const p of pages.filter((f) => !f.startsWith('en'))) {
+    let words = fs.readFileSync(path.join(out, p), 'utf8').replace(/<(script|style|head)[^]*?<\/\1>/g, '').replace(/<[^>]+>/g, ' ');
+    for (const x of load(root).lists) words = words.replaceAll(esc(x.body.order.number), '');
+    assert.equal(words.replace(/GitHub|JSON|English/g, '').match(/[A-Za-z]{2,}/)?.[0], undefined, p);
+    // A note never stands twice on the same day.
+    for (const [day] of fs.readFileSync(path.join(out, p), 'utf8').matchAll(/<li id="d[^]*?<\/li>/g)) {
+      const small = [...day.matchAll(/class="small">([^<]+)</g)].map((m) => m[1]);
+      assert.equal(new Set(small).size, small.length, `${p}: ${small}`);
     }
   }
   // Nothing may load from another site: no fonts, scripts, pictures or counters.

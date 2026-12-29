@@ -71,6 +71,7 @@ export function build(root, out) {
   write('.nojekyll', '');
 
   const nameOf = (id, l) => data.names[l]?.[id] ?? data.names.en[id];
+  const wordOf = (s, l) => data.words[s]?.[l] ?? s;
   const stateOf = (code, l) => data.states[code][l] ?? data.states[code].en;
   const projectName = (l) => project.name[l] ?? project.name.en;
   const repo = `https://github.com/${project.repo}`;
@@ -85,7 +86,7 @@ export function build(root, out) {
   for (const x of data.lists) {
     write(`api/v1/${x.year}/${x.code}.json`, JSON.stringify({
       state: x.code, year: +x.year, names: data.states[x.code], order: x.body.order,
-      holidays: x.body.holidays.map((h) => ({ ...h, name: h.name, names: Object.fromEntries(Object.keys(data.names).filter((l) => data.names[l][h.name]).map((l) => [l, data.names[l][h.name]])) })),
+      holidays: x.body.holidays.map((h) => ({ ...h, ...(h.only_for && { only_for_names: { en: h.only_for, ...data.words[h.only_for] } }), names: Object.fromEntries(Object.keys(data.names).filter((l) => data.names[l][h.name]).map((l) => [l, data.names[l][h.name]])) })),
     }, null, 1));
   }
 
@@ -95,8 +96,8 @@ export function build(root, out) {
     const dayMonth = (d) => `${+d.slice(8)} ${t.months[+d.slice(5, 7) - 1]}`;
     const longDate = (d) => `${dayMonth(d)} ${d.slice(0, 4)}`;
     const notesOf = (h) => [
-      h.type !== 'public' && h.type !== 'optional' && t[`type_${h.type}`],
-      h.only_for && fill(t.only_for, { who: h.only_for }),
+      h.type !== 'public' && h.type !== 'optional' && !(h.type === 'bank' && h.only_for) && t[`type_${h.type}`],
+      h.only_for && fill(t.only_for, { who: wordOf(h.only_for, l) }),
       h.moon && t.moon,
     ].filter(Boolean);
     // Shared by both pages: how long until a date, counted in India's days wherever the reader is.
@@ -252,7 +253,13 @@ ${ground(up)}
         }).join('');
         return `<li><span class="m">${esc(m)}</span><div class="d">${cells}</div></li>`;
       }).join('\n');
-      const row = ([d, hs]) => `<li id="d${d.slice(5)}" data-date="${d}"${hs.some((h) => OFF.includes(h.type)) ? ' class="off"' : ''}>${moon(d)}<div><p class="day">${esc(dayMonth(d))}, ${esc(t.days[hs[0].day])}</p>${hs.map((h) => `<p class="what">${esc(nameOf(h.name, l))}</p>${notesOf(h).map((n) => `<p class="small">${esc(n)}</p>`).join('')}`).join('')}</div></li>`;
+      // A note that holds for every festival of the day is written once, below them.
+      const dayRows = (hs) => {
+        const small = (ns) => ns.map((n) => `<p class="small">${esc(n)}</p>`).join('');
+        const shared = hs.length > 1 ? notesOf(hs[0]).filter((n) => hs.every((h) => notesOf(h).includes(n))) : [];
+        return hs.map((h) => `<p class="what">${esc(nameOf(h.name, l))}</p>${small(notesOf(h).filter((n) => !shared.includes(n)))}`).join('') + small(shared);
+      };
+      const row = ([d, hs]) => `<li id="d${d.slice(5)}" data-date="${d}"${hs.some((h) => OFF.includes(h.type)) ? ' class="off"' : ''}>${moon(d)}<div><p class="day">${esc(dayMonth(d))}, ${esc(t.days[hs[0].day])}</p>${dayRows(hs)}</div></li>`;
       const list = t.months.map((m, i) => {
         const r = main.filter(inMonth(i));
         return r.length ? `<h2>${esc(m)}</h2>\n<ul class="days">\n${r.map(row).join('\n')}\n</ul>` : '';
@@ -262,7 +269,7 @@ ${ground(up)}
         title, lang: l, code: x.code, stamp: o.date.length === 7 ? `${o.date}-01` : o.date,
         rows: x.body.holidays.filter((h) => OFF.includes(h.type)).map((h) => ({
           date: h.date, id: h.name, title: nameOf(h.name, l),
-          about: [h.only_for && fill(t.only_for, { who: h.only_for }), h.moon && t.moon].filter(Boolean).join('. '),
+          about: [h.only_for && fill(t.only_for, { who: wordOf(h.only_for, l) }), h.moon && t.moon].filter(Boolean).join('. '),
         })),
       }));
       layout({
@@ -288,7 +295,7 @@ ${list}
 ${optional.map((h) => `<li><b>${esc(dayMonth(h.date))}</b><span>${esc(nameOf(h.name, l))}${notesOf(h).map((n) => `<span class="small">${esc(n)}</span>`).join('')}</span></li>`).join('\n')}
 </ul>` : ''}
 <section class="source"><h2>${esc(t.source)}</h2>
-<p>${esc(fill(t.order, { number: o.number, date: o.date.length === 7 ? `${t.months[+o.date.slice(5) - 1]} ${o.date.slice(0, 4)}` : longDate(o.date), by: o.issued_by }))}</p>
+<p>${esc(fill(t.order, { number: wordOf(o.number, l), date: o.date.length === 7 ? `${t.months[+o.date.slice(5) - 1]} ${o.date.slice(0, 4)}` : longDate(o.date), by: wordOf(o.issued_by, l) }))}</p>
 <ul>
 ${o.official_url ? `<li><a href="${esc(o.official_url)}" rel="nofollow">${esc(t.official)}</a></li>` : ''}
 <li><a href="${esc(o.read_from)}" rel="nofollow">${esc(t.read_from)}</a></li>

@@ -59,7 +59,6 @@ holidays:
     day: Thu
     name: bank-closing
     type: bank
-    only_for: "Banks"
   - date: 2027-04-14
     day: Wed
     name: ambedkar-jayanti
