@@ -25,6 +25,16 @@ void main() {
     expect(data.nameOf('holi', 'ta'), 'Holi');
   });
 
+  test('who gets a day is written in the reader\'s language', () {
+    final data = CalendarData.parse(source);
+    for (final l in data.lists) {
+      for (final h in l.holidays.where((h) => h.onlyFor != null)) {
+        expect(data.wordOf(h.onlyFor!, 'hi'), isNot(matches(RegExp('[A-Za-z]'))));
+        expect(data.wordOf(h.onlyFor!, 'en'), h.onlyFor);
+      }
+    }
+  });
+
   test('next holiday: today counts, optional and bank days do not', () {
     final hr = CalendarData.parse(source).lists.firstWhere((l) => l.code == 'IN-HR' && l.year == 2027);
     expect(hr.next(DateTime(2027, 1, 26, 23, 59))!.id, 'republic-day');

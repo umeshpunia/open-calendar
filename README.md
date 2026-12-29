@@ -49,6 +49,8 @@ Each holiday has a `type`:
 
 `moon: true` means that the date can change when the moon is sighted.
 
+`only_for` says who gets the day when it is not everybody, and `only_for_names` holds the same text in every language.
+
 ## Run it
 
 You need [Node.js](https://nodejs.org) 20 or newer.
@@ -74,4 +76,4 @@ This is not a government site. Dates can change, sometimes at short notice, so c
 
 ## Licence
 
-[MIT](LICENSE), for the code and for the lists.
+[MIT](LICENSE), for the code and for the lists. The Khand font in `site/fonts` is by the Indian Type Foundry, under the [SIL Open Font License](site/fonts/OFL.txt).

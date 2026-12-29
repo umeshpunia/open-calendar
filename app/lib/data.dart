@@ -52,7 +52,7 @@ class HolidayList {
 
 /// Everything in assets/data.json.
 class CalendarData {
-  CalendarData({required this.names, required this.lists});
+  CalendarData({required this.names, required this.lists, this.words = const {}});
 
   factory CalendarData.parse(String source) {
     final j = jsonDecode(source) as Map<String, dynamic>;
@@ -60,12 +60,21 @@ class CalendarData {
       names: {
         for (final e in (j['names'] as Map<String, dynamic>).entries) e.key: (e.value as Map).cast<String, String>(),
       },
+      words: {
+        for (final e in (j['words'] as Map<String, dynamic>).entries) e.key: (e.value as Map).cast<String, String>(),
+      },
       lists: [for (final l in j['lists'] as List) HolidayList.fromJson(l as Map<String, dynamic>)],
     );
   }
 
   final Map<String, Map<String, String>> names;
   final List<HolidayList> lists;
+
+  /// Words such as "Sikh employees", by their English text and then by language.
+  final Map<String, Map<String, String>> words;
+
+  /// [text] in [lang], or as it stands in the list while nobody has translated it.
+  String wordOf(String text, String lang) => words[text]?[lang] ?? text;
 
   /// The name in [lang], or in English while nobody has translated it yet.
   String nameOf(String id, String lang) => names[lang]?[id] ?? names['en']![id]!;

@@ -49,15 +49,17 @@ holidays:
 - **name:** a key from [`data/names/en.yaml`](data/names/en.yaml). If your festival is not there, add it to that file, and to your own language's file if you can.
 - **type:** `public`, `weekend`, `state`, `bank` or `optional`. The [README](README.md#use-the-data) says what each one means.
 - **moon: true** for days that depend on the moon, such as Eid and Muharram.
-- **only_for:** when only some offices, districts or people get the day.
+- **only_for:** when only some offices, districts or people get the day. Write it in English.
+
+The website is in Hindi too, so a new festival name, `only_for` or `issued_by` needs its Hindi text: names go in `data/names/hi.yaml`, the rest in [`data/words.yaml`](data/words.yaml). The check tells you what is missing. If you don't write Hindi, say so in your pull request and somebody will add it.
 
 Two festivals on one date are two blocks.
 
 ## Add a language
 
-Create `data/names/xx.yaml`, where `xx` is your language's code, such as `mr` for Marathi, `ta` for Tamil or `bn` for Bengali. Copy [`data/names/hi.yaml`](data/names/hi.yaml) and change only the right side. You can start with ten names. Whatever is missing is shown in English until someone adds it.
+Create `data/names/xx.yaml`, where `xx` is your language's code, such as `mr` for Marathi, `ta` for Tamil or `bn` for Bengali. Copy [`data/names/hi.yaml`](data/names/hi.yaml) and change only the right side. You can start with ten names. Whatever is missing is shown in English until someone adds it. [`data/words.yaml`](data/words.yaml) holds the few other words, such as "Sikh employees".
 
-To put the whole website in your language, add `site/text/xx.yaml` too.
+To put the whole website in your language, add `site/text/xx.yaml` too. From then on every name and word needs its text in your language.
 
 ## Fix a wrong date
 

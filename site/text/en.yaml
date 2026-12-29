@@ -3,12 +3,20 @@ tagline: Government holidays for every Indian state, each with its order.
 choose: Choose your state
 next: Next holiday
 today: Today
+tomorrow: Tomorrow
+days_left: "{n} days to go"
+next_in: "{state}: next holiday"
+year_over: "{state}: all {year} holidays are over."
+whole_year: "Full {year} list, {n} days off"
+year_view: "{year} at a glance"
+ring: Offices are closed on the days with a ring and a number.
+moon_drawn: Each day shows that evening's moon at 7 pm in India. It is calculated, and it does not decide any holiday.
+moon_drawn_one: That evening's moon, drawn from a calculation. It does not decide the holiday.
 missing_title: States still missing
 missing: These lists are not here yet. Anyone can add one, no coding needed.
 add_state: How to add a state
 holidays_title: "{state} government holidays {year}"
 page_desc: "{state} government holiday list {year} with dates, weekdays and the government order. Free, no ads."
-count: "{n} days"
 to_calendar: Add to phone calendar
 to_calendar_help: Downloads a file. Open it and your calendar app adds these days.
 json: Data as JSON

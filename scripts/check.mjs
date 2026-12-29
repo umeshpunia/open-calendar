@@ -23,11 +23,15 @@ export function weekday(date) {
   return d.toISOString().slice(0, 10) === date ? DAYS[d.getUTCDay()] : null;
 }
 
-export function check({ states, names, lists }) {
+// "languages" are the languages of the website. A word missing in one of them would show up in English there.
+export function check({ states, words = {}, names, lists, languages = [] }) {
   const errors = [];
   const notes = [];
   const en = names.en ?? {};
   const used = new Set();
+  const usedWords = new Set();
+  const others = languages.filter((l) => l !== 'en');
+  const help = 'If you do not know that language, say so in your pull request and somebody will add it';
 
   for (const { file, year, code, body } of lists) {
     const say = (msg) => errors.push(`${file}: ${msg}`);
@@ -47,6 +51,14 @@ export function check({ states, names, lists }) {
     if (o.checked === 'official' && !isUrl(o.official_url)) say('"checked: official" needs "official_url"');
 
     if (!Array.isArray(body.holidays) || body.holidays.length === 0) { say('no holidays listed'); continue; }
+    const needWord = (text, where) => {
+      if (!isText(text)) return;
+      usedWords.add(text);
+      for (const l of others) if (!isText(words[text]?.[l])) say(`${where}"${text}" has no "${l}" text in data/words.yaml. ${help}`);
+    };
+    needWord(o.issued_by, 'issued by ');
+    if (isText(o.number) && !/\d/.test(o.number)) needWord(o.number, 'order number ');
+    for (const l of others) if (states[code] && !isText(states[code][l])) say(`${code} has no "${l}" name in data/states.yaml. ${help}`);
     const seen = new Set();
     let last = '';
     body.holidays.forEach((h, i) => {
@@ -65,6 +77,7 @@ export function check({ states, names, lists }) {
       if (!TYPES.includes(h.type)) say(`${where}: "type" must be one of ${TYPES.join(', ')}`);
       if ('moon' in h && h.moon !== true) say(`${where}: write "moon: true" or leave the line out`);
       for (const k of ['only_for', 'note']) if (k in h && !isText(h[k])) say(`${where}: "${k}" is empty`);
+      if ('only_for' in h) needWord(h.only_for, `${where}: `);
       const key = `${h.date} ${h.name}`;
       if (seen.has(key)) say(`${where}: listed twice`);
       seen.add(key);
@@ -82,9 +95,11 @@ export function check({ states, names, lists }) {
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(k)) errors.push(`${file}: "${k}" may only use small letters, digits and hyphens`);
     }
     const missing = Object.keys(en).filter((k) => !(k in table));
-    if (missing.length) notes.push(`${file}: ${missing.length} of ${Object.keys(en).length} names still to translate`);
+    if (others.includes(lang)) for (const k of missing) errors.push(`${file}: "${k}" is missing, and the website is in this language. ${help}`);
+    else if (missing.length) notes.push(`${file}: ${missing.length} of ${Object.keys(en).length} names still to translate`);
   }
   for (const k of Object.keys(en)) if (!used.has(k)) errors.push(`data/names/en.yaml: "${k}" is not used in any list`);
+  for (const k of Object.keys(words)) if (!usedWords.has(k)) errors.push(`data/words.yaml: "${k}" is not used in any list`);
   return { errors, notes };
 }
 
